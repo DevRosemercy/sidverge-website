@@ -4,76 +4,234 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sidverge Innovations Limited | Ideas. Strategy. Impact.</title>
-<meta name="description" content="Sidverge Innovations Limited — integrated creative execution and evidence-driven advisory across Kenya.">
-<meta property="og:title" content="Sidverge Innovations Limited">
-<meta property="og:description" content="Ideas. Strategy. Impact. — Kenya-wide creative execution and evidence-driven advisory.">
-<meta property="og:image" content="https://i.ibb.co/27FX4Xj6/Whats-App-Image-2026-12-24-at-21-50-47.jpg">
-<link rel="icon" href="https://i.ibb.co/27FX4Xj6/Whats-App-Image-2026-12-24-at-21-50-47.jpg" type="image/jpeg">
+<meta name="description" content="Sidverge Innovations Limited — creative execution and evidence-driven advisory across Kenya.">
+<link rel="icon" href="logo.png" type="image/png">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body class="font-body bg-white ink antialiased overflow-x-hidden">
+<style>
+  html { scroll-behavior: smooth; }
+  ::selection { background: #000; color: #fff; }
+  body { -webkit-font-smoothing: antialiased; overflow-x: hidden; font-family: 'Inter', sans-serif; background: #fff; color: #0A0A0A; }
+  .font-display { font-family: 'Archivo Black', sans-serif; }
+  .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+  .font-mono { font-family: 'JetBrains Mono', monospace; }
+  .ink { color: #0A0A0A; }
+  .bg-ink { background: #0A0A0A; }
+  .ash { color: #6B6B6B; }
+  .silver { color: #C4C4C4; }
+  .silverlight { color: #E9E9E9; }
+  .bg-smoke { background: #F7F7F7; }
+  .rule { height: 1px; background: #D9D9D9; }
+  .logo-invert { filter: brightness(0) invert(1); }
 
-<header class="fixed top-0 inset-x-0 z-50 bg-ink/85 backdrop-blur-md border-b border-white/10">
-  <div class="max-w-[1440px] mx-auto px-8 h-20 flex items-center justify-between">
-    <a href="index.html">
-      <img src="https://i.ibb.co/27FX4Xj6/Whats-App-Image-2026-12-24-at-21-50-47.jpg" alt="Sidverge Innovations Limited" class="h-11 w-auto logo-invert">
+  /* Watermark */
+  .watermark { position: absolute; pointer-events: none; user-select: none; z-index: 0;
+    background-image: url('logo.png'); background-size: contain; background-repeat: no-repeat; background-position: center; }
+  .watermark-light { filter: grayscale(1) contrast(1.1); mix-blend-mode: multiply; opacity: 0.05; }
+  .watermark-dark { filter: invert(1) grayscale(1) brightness(1.4); mix-blend-mode: screen; opacity: 0.07; }
+  .section-content { position: relative; z-index: 2; }
+
+  /* Canvas safety — never shows white */
+  #particles { background: transparent !important; display: block; }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(28px); animation: reveal-fallback 1s cubic-bezier(.16,1,.3,1) forwards; }
+  @keyframes reveal-fallback { 0% { opacity: 0; transform: translateY(28px);} 100% { opacity: 1; transform: translateY(0);} }
+  .reveal.in { opacity: 1 !important; transform: none !important; animation: none; }
+  .reveal-delay-1 { animation-delay: .12s; }
+  .reveal-delay-2 { animation-delay: .24s; }
+  .reveal-delay-3 { animation-delay: .36s; }
+
+  /* Motion */
+  @keyframes spin-slow { to { transform: rotate(360deg); } }
+  .spin-slow { animation: spin-slow 45s linear infinite; transform-origin: center; }
+  @keyframes spin-rev { to { transform: rotate(-360deg); } }
+  .spin-rev { animation: spin-rev 60s linear infinite; transform-origin: center; }
+  @keyframes drift { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+  .drift { animation: drift 7s ease-in-out infinite; }
+  @keyframes softpulse { 0%,100% { box-shadow: 0 0 0 0 rgba(196,196,196,.35); } 50% { box-shadow: 0 0 0 12px rgba(196,196,196,0); } }
+  .softpulse { animation: softpulse 2.8s ease-in-out infinite; }
+  @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  .marquee-track { display: flex; width: max-content; animation: marquee 28s linear infinite; }
+  @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+  .text-silver-gradient { background: linear-gradient(90deg, #C4C4C4, #FFFFFF, #C4C4C4); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 6s linear infinite; }
+  @keyframes scanline { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+  .scanline { position: relative; overflow: hidden; }
+  .scanline::after { content: ''; position: absolute; top: 0; left: 0; height: 1px; width: 100%; background: linear-gradient(90deg, transparent, #C4C4C4, transparent); animation: scanline 4s ease-in-out infinite; }
+  @keyframes float-x { 0%,100% { transform: translateX(0) } 50% { transform: translateX(16px) } }
+  .float-x { animation: float-x 10s ease-in-out infinite; }
+
+  @keyframes beam-sweep {
+    0%   { transform: translateX(-120%) skewX(-20deg); opacity: 0; }
+    20%  { opacity: 0.8; }
+    50%  { transform: translateX(120%) skewX(-20deg); opacity: 0; }
+    100% { transform: translateX(120%) skewX(-20deg); opacity: 0; }
+  }
+  .hero-beam {
+    position: absolute; top: 0; left: 0; width: 40%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+    animation: beam-sweep 9s ease-in-out infinite;
+    pointer-events: none; z-index: 1;
+  }
+  @keyframes hero-pulse {
+    0%,100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.05); }
+  }
+  .hero-pulse { animation: hero-pulse 6s ease-in-out infinite; }
+
+  .card-lift { transition: transform .5s cubic-bezier(.16,1,.3,1), box-shadow .5s, border-color .5s; }
+  .card-lift:hover { transform: translateY(-8px); box-shadow: 0 32px 64px -32px rgba(0,0,0,.35); border-color: #C4C4C4; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: #C4C4C4; }
+  .contact-link { border: none !important; }
+
+  @media (max-width: 640px) {
+    .watermark { opacity: .035 !important; background-size: 70% !important; }
+    .reveal { transform: translateY(18px); }
+    input, select, textarea { font-size: 16px !important; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .spin-slow, .spin-rev, .drift, .softpulse, .float-x, .text-silver-gradient,
+    .marquee-track, .scanline::after, .reveal, .hero-beam, .hero-pulse { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
+  }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- ================= NAV ================= -->
+<header class="fixed top-0 inset-x-0 z-50 bg-ink/90 backdrop-blur-md border-b border-white/10">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between">
+    <a href="#top" class="flex items-center">
+      <img src="logo.png" alt="Sidverge Innovations Limited" class="h-10 md:h-12 w-auto logo-invert" onerror="this.style.display='none'">
     </a>
     <nav class="hidden md:flex items-center gap-9 text-[12px] tracking-[0.18em] uppercase text-white/65">
-      <a href="index.html" class="text-white">Home</a>
-      <a href="services.html" class="hover:text-white transition">Services</a>
-      <a href="leadership.html" class="hover:text-white transition">Leadership</a>
-      <a href="contact.html" class="hover:text-white transition">Contact</a>
+      <a href="#about" class="hover:text-white transition">About</a>
+      <a href="#pillars" class="hover:text-white transition">Pillars</a>
+      <a href="#leadership" class="hover:text-white transition">Leadership</a>
+      <a href="#contact" class="hover:text-white transition">Contact</a>
     </nav>
     <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment."
-       target="_blank" class="hidden md:inline-flex items-center gap-2 bg-white text-ink px-6 py-2.5 text-[12px] font-semibold tracking-wide hover:bg-silverlight transition">
-      Start a Conversation
-    </a>
+       target="_blank" class="hidden md:inline-flex bg-white text-ink px-6 py-2.5 text-[12px] font-semibold">Start a Conversation</a>
     <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="Menu">☰</button>
   </div>
-  <div id="mobileMenu" class="hidden md:hidden bg-ink border-t border-white/10 px-8 py-5 space-y-4 text-sm text-white/80">
-    <a href="index.html" class="block">Home</a>
-    <a href="services.html" class="block">Services</a>
-    <a href="leadership.html" class="block">Leadership</a>
-    <a href="contact.html" class="block">Contact</a>
+  <div id="mobileMenu" class="hidden md:hidden bg-ink border-t border-white/10 px-5 py-5 space-y-4 text-sm text-white/80">
+    <a href="#about" class="block">About</a>
+    <a href="#pillars" class="block">Pillars</a>
+    <a href="#leadership" class="block">Leadership</a>
+    <a href="#contact" class="block">Contact</a>
     <a href="https://wa.me/254729900031" target="_blank" class="block font-semibold text-white pt-2 border-t border-white/10">Start a Conversation →</a>
   </div>
 </header>
 
-<section class="relative min-h-screen bg-ink text-white flex items-center overflow-hidden">
-  <div class="watermark watermark-dark inset-0 bg-[length:520px] md:bg-[length:760px]"></div>
-  <svg class="absolute right-[-140px] top-1/2 -translate-y-1/2 w-[900px] h-[900px] opacity-[0.12] hidden md:block" viewBox="0 0 900 900" fill="none" aria-hidden="true">
+<!-- ================= HERO ================= -->
+<section id="top" class="relative min-h-screen bg-ink text-white flex items-center overflow-hidden">
+  <canvas id="particles" class="absolute inset-0 w-full h-full opacity-70" aria-hidden="true"></canvas>
+  <div class="hero-beam"></div>
+  <div class="watermark watermark-dark inset-0 bg-[length:340px] md:bg-[length:760px] hero-pulse"></div>
+
+  <svg class="absolute right-[-140px] top-1/2 -translate-y-1/2 w-[560px] md:w-[900px] h-[560px] md:h-[900px] opacity-[0.16] hidden sm:block" viewBox="0 0 900 900" fill="none" aria-hidden="true">
     <circle cx="450" cy="450" r="420" stroke="white" stroke-width="0.75" class="spin-slow" stroke-dasharray="5 12"/>
-    <circle cx="450" cy="450" r="330" stroke="white" stroke-width="0.5"/>
-    <circle cx="450" cy="450" r="240" stroke="white" stroke-width="0.5" stroke-dasharray="2 9"/>
+    <circle cx="450" cy="450" r="330" stroke="white" stroke-width="0.5" class="spin-rev"/>
+    <circle cx="450" cy="450" r="240" stroke="white" stroke-width="0.5" stroke-dasharray="2 9" class="spin-slow"/>
+    <circle cx="450" cy="450" r="150" stroke="white" stroke-width="0.3"/>
     <path d="M320 270 C 460 220, 520 360, 400 440 C 300 510, 380 650, 560 600" stroke="white" stroke-width="1.5" class="drift"/>
   </svg>
-  <div class="relative z-10 max-w-[1440px] mx-auto px-8 pt-32 pb-24 w-full">
-    <p class="font-mono text-[11px] tracking-[0.4em] text-silver mb-8 reveal">KENYA-WIDE PROFESSIONAL SERVICES</p>
-    <h1 class="font-display text-[clamp(3rem,7.5vw,6.5rem)] leading-[0.95] max-w-5xl reveal">
-      Ideas that travel.<br>
-      <span class="text-white/35">Strategy that holds.</span><br>
-      <span class="font-serif italic font-normal text-silver text-silver-gradient">Impact that measures.</span>
+
+  <svg class="absolute left-[-100px] bottom-[-100px] w-[400px] h-[400px] opacity-[0.08] hidden md:block" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+    <circle cx="200" cy="200" r="180" stroke="white" stroke-width="1" stroke-dasharray="3 8" class="spin-slow"/>
+    <circle cx="200" cy="200" r="120" stroke="white" stroke-width="0.5" class="spin-rev"/>
+  </svg>
+
+  <div class="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8 pt-28 md:pt-32 pb-16 md:pb-24 w-full">
+    <div class="flex items-center gap-3 mb-6 md:mb-8 reveal">
+      <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+      <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-silver">IDEAS. STRATEGY. IMPACT.</p>
+    </div>
+
+    <h1 class="font-display text-[clamp(2.4rem,9vw,6.5rem)] leading-[0.98] max-w-5xl reveal">
+      Creative execution.<br>
+      <span class="text-white/35">Evidence-driven advisory.</span><br>
+      <span class="font-serif italic font-normal text-silver text-silver-gradient" id="typewriter">Under one roof.</span>
     </h1>
-    <p class="mt-10 text-lg md:text-xl text-white/60 max-w-xl font-light reveal">
-      One company. Two complementary pillars — creative execution and evidence-driven advisory, delivered across all 46 counties.
+
+    <p class="mt-6 md:mt-10 text-base md:text-xl text-white/60 max-w-xl font-light reveal">
+      Serving corporates, government, NGOs and development partners across all 46 counties.
     </p>
-    <div class="mt-12 flex flex-wrap items-center gap-6 reveal">
+
+    <div class="mt-8 md:mt-12 flex flex-wrap items-center gap-4 md:gap-6 reveal">
       <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment."
-         target="_blank" class="bg-white text-ink px-9 py-4 font-semibold hover:bg-silverlight transition">
-        Start a Conversation
+         target="_blank" class="relative group bg-white text-ink px-7 md:px-9 py-3.5 md:py-4 font-semibold hover:bg-silverlight transition overflow-hidden">
+        <span class="relative z-10">Start a Conversation</span>
+        <span class="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></span>
       </a>
-      <a href="services.html" class="text-white/70 hover:text-white transition text-sm tracking-wide border-b border-white/30 pb-1">
-        Explore our pillars →
+      <a href="#pillars" class="text-white/70 hover:text-white transition text-sm tracking-wide relative group">
+        <span>Explore our pillars</span>
+        <span class="ml-1 inline-block group-hover:translate-x-1 transition-transform">→</span>
+      </a>
+    </div>
+
+    <div class="mt-12 md:mt-16 pt-6 md:pt-8 border-t border-white/15 grid grid-cols-3 max-w-md gap-4 md:gap-6 reveal">
+      <div>
+        <span class="font-display text-2xl md:text-4xl counter" data-target="46">0</span>
+        <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">COUNTIES</p>
+      </div>
+      <div>
+        <span class="font-display text-2xl md:text-4xl counter" data-target="2">0</span>
+        <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">PILLARS</p>
+      </div>
+      <div>
+        <span class="font-display text-2xl md:text-4xl counter" data-target="8">0</span>
+        <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">QA CONTROLS</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 inset-x-0 h-px bg-white/10 scanline"></div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="bg-white border-y border-gray-200 py-3 md:py-4 overflow-hidden">
+  <div class="marquee-track">
+    <div class="flex items-center gap-10 md:gap-12 px-5 md:px-6 font-mono text-[10px] md:text-xs tracking-[0.3em] text-ash whitespace-nowrap">
+      <span>IDEAS.</span><span>STRATEGY.</span><span>IMPACT.</span><span class="text-silver">●</span>
+      <span>BRAND ACTIVATIONS</span><span class="text-silver">●</span>
+      <span>RESEARCH & CONSULTANCY</span><span class="text-silver">●</span>
+      <span>MONITORING & EVALUATION</span><span class="text-silver">●</span>
+      <span>DATA ANALYTICS</span><span class="text-silver">●</span>
+      <span>KENYA-WIDE DELIVERY</span><span class="text-silver">●</span>
+    </div>
+    <div class="flex items-center gap-10 md:gap-12 px-5 md:px-6 font-mono text-[10px] md:text-xs tracking-[0.3em] text-ash whitespace-nowrap" aria-hidden="true">
+      <span>IDEAS.</span><span>STRATEGY.</span><span>IMPACT.</span><span class="text-silver">●</span>
+      <span>BRAND ACTIVATIONS</span><span class="text-silver">●</span>
+      <span>RESEARCH & CONSULTANCY</span><span class="text-silver">●</span>
+      <span>MONITORING & EVALUATION</span><span class="text-silver">●</span>
+      <span>DATA ANALYTICS</span><span class="text-silver">●</span>
+      <span>KENYA-WIDE DELIVERY</span><span class="text-silver">●</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="relative bg-white py-16 md:py-36 overflow-hidden">
+  <div class="watermark watermark-light right-[-180px] top-1/2 -translate-y-1/2 w-[360px] md:w-[640px] h-[360px] md:h-[640px]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8 grid md:grid-cols-12 gap-8 md:gap-16">
+    <div class="md:col-span-5 reveal">
+      <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-4 md:mb-6">ABOUT SIDVERGE</p>
+      <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-tight">One company,<br>two complementary<br>pillars.</h2>
+      <div class="rule w-20 md:w-24 mt-6 md:mt-10"></div>
+    </div>
+    <div class="md:col-span-7 space-y-4 md:space-y-6 text-base md:text-lg text-ash reveal reveal-delay-1">
+      <p>Sidverge Innovations Limited is a multi-sector professional services company delivering integrated creative, technical and evidence-driven solutions across Kenya — with nationwide operational capacity supported by flexible project-based personnel mobilisation and operational partnerships.</p>
+      <p>We serve corporates, government and public institutions, NGOs and development partners. By uniting market-facing execution with rigorous research and data practice under one roof, we help organisations design sharper strategies, reach audiences effectively and measure real outcomes.</p>
+      <a href="#pillars" class="inline-block text-ink text-sm font-semibold hover:text-ash transition">
+        <span>See what we do</span><span class="ml-1 inline-block">→</span>
       </a>
     </div>
   </div>
-  <div class="absolute bottom-0 inset-x-0 h-px bg-white/10"></div>
 </section>
 
-<div class="bg-white border-b border-gray-200">
-  <div class="max-w-[1440px] mx-auto px-8 py-5 flex flex-wrap items-center justify-center gap-x-10 gap-y-2 font-mono text-[10px] tracking-[0.3em] text-ash">
+<!-- ================= CLIENTS ================= -->
+<div class="bg-smoke border-y border-gray-200">
+  <div class="max-w-[1440px] mx-auto px-5 md:px-8 py-4 md:py-5 flex flex-wrap items-center justify-center gap-x-6 md:gap-x-10 gap-y-2 font-mono text-[9px] md:text-[10px] tracking-[0.25em] md:tracking-[0.3em] text-ash">
     <span class="text-ink font-semibold">CLIENTS SERVED</span>
     <span>CORPORATES</span><span class="text-silver">●</span>
     <span>GOVERNMENT & PUBLIC INSTITUTIONS</span><span class="text-silver">●</span>
@@ -81,114 +239,233 @@
   </div>
 </div>
 
-<section class="relative bg-white py-36 overflow-hidden">
-  <div class="watermark watermark-light right-[-180px] top-1/2 -translate-y-1/2 w-[640px] h-[640px]"></div>
-  <div class="section-content max-w-[1440px] mx-auto px-8 grid md:grid-cols-12 gap-16">
-    <div class="md:col-span-5 reveal">
-      <p class="font-mono text-[11px] tracking-[0.4em] text-ash mb-6">ABOUT SIDVERGE</p>
-      <h2 class="font-display text-4xl md:text-5xl leading-tight">One company,<br>two complementary<br>pillars.</h2>
-      <div class="rule w-24 mt-10"></div>
-    </div>
-    <div class="md:col-span-7 space-y-6 text-lg text-ash reveal reveal-delay-1">
-      <p>Sidverge Innovations Limited is a multi-sector professional services company delivering integrated creative, technical and evidence-driven solutions across Kenya — with nationwide operational capacity supported by flexible project-based personnel mobilisation and operational partnerships.</p>
-      <p>We serve corporates, government and public institutions, NGOs and development partners. By uniting market-facing execution with rigorous research and data practice under one roof, we help organisations design sharper strategies, reach audiences effectively and measure real outcomes.</p>
-      <a href="services.html" class="inline-block text-ink text-sm font-semibold border-b border-ink pb-1 hover:text-ash transition">See what we do →</a>
+<!-- ================= PILLARS ================= -->
+<section id="pillars" class="relative bg-white py-16 md:py-36 overflow-hidden">
+  <div class="watermark watermark-light left-[-160px] bottom-[-120px] w-[360px] md:w-[600px] h-[360px] md:h-[600px]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8">
+    <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-4 reveal">WHAT WE DO</p>
+    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-10 md:mb-20 reveal">Two pillars. One standard.</h2>
+
+    <div class="grid md:grid-cols-2 gap-6 md:gap-8">
+      <div class="bg-ink text-white p-6 md:p-10 card-lift reveal border border-white/10 relative overflow-hidden">
+        <div class="watermark watermark-dark right-[-100px] bottom-[-100px] w-[280px] h-[280px] opacity-[0.06]"></div>
+        <div class="section-content">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-4xl md:text-6xl text-white/25">01</span>
+            <p class="font-mono text-[9px] md:text-[11px] tracking-[0.3em] text-silver">CREATIVE</p>
+          </div>
+          <h3 class="font-display text-xl md:text-3xl mb-4 md:mb-6">Marketing & Brand Solutions</h3>
+          <ul class="space-y-2 md:space-y-3 text-sm md:text-base text-white/80">
+            <li>Marketing & Brand Activations</li>
+            <li>Advertising & Strategic Communications</li>
+            <li>Events & Brand Experiences</li>
+          </ul>
+          <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20Pillar%2001." target="_blank"
+             class="inline-block mt-6 md:mt-8 text-sm tracking-wide text-silver hover:text-white transition">
+            <span>Discuss Pillar 01</span><span class="ml-1 inline-block">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white border border-gray-200 p-6 md:p-10 card-lift reveal reveal-delay-1 relative overflow-hidden">
+        <div class="watermark watermark-light right-[-100px] bottom-[-100px] w-[280px] h-[280px] opacity-[0.05]"></div>
+        <div class="section-content">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-4xl md:text-6xl text-silverlight">02</span>
+            <p class="font-mono text-[9px] md:text-[11px] tracking-[0.3em] text-ash">EVIDENCE</p>
+          </div>
+          <h3 class="font-display text-xl md:text-3xl mb-4 md:mb-6">Research & Technical Consultancy</h3>
+          <ul class="space-y-2 md:space-y-3 text-sm md:text-base text-ash">
+            <li>Research & Consultancy</li>
+            <li>Monitoring, Evaluation & Learning (MEL)</li>
+            <li>Data Management & Analytics</li>
+          </ul>
+          <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20Pillar%2002." target="_blank"
+             class="inline-block mt-6 md:mt-8 text-sm tracking-wide text-ink hover:text-ash transition">
+            <span>Discuss Pillar 02</span><span class="ml-1 inline-block">→</span>
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="relative bg-smoke py-36 overflow-hidden">
-  <div class="watermark watermark-light left-[-160px] bottom-[-120px] w-[600px] h-[600px]"></div>
-  <div class="section-content max-w-[1440px] mx-auto px-8">
-    <p class="font-mono text-[11px] tracking-[0.4em] text-ash mb-4 reveal">WHAT WE DO</p>
-    <h2 class="font-display text-4xl md:text-5xl mb-20 reveal">Two pillars. One standard.</h2>
-    <div class="grid md:grid-cols-2 gap-16">
-      <div class="reveal">
-        <div class="flex items-baseline gap-4 mb-6">
-          <span class="font-display text-6xl text-silverlight">01</span>
-          <p class="font-mono text-[11px] tracking-[0.3em] text-ash">CREATIVE & MARKET-FACING</p>
-        </div>
-        <h3 class="font-display text-3xl mb-6">Marketing & Brand Solutions</h3>
-        <ul class="space-y-3 text-ash mb-8">
-          <li class="flex gap-3"><span class="text-ink">—</span> Marketing & Brand Activations</li>
-          <li class="flex gap-3"><span class="text-ink">—</span> Advertising & Strategic Communications</li>
-          <li class="flex gap-3"><span class="text-ink">—</span> Events & Brand Experiences</li>
-        </ul>
-        <a href="services.html#pillar01" class="inline-block bg-ink text-white px-6 py-3 text-sm font-semibold hover:bg-ink/90 transition">Explore Pillar 01 →</a>
-      </div>
-      <div class="reveal reveal-delay-1">
-        <div class="flex items-baseline gap-4 mb-6">
-          <span class="font-display text-6xl text-silverlight">02</span>
-          <p class="font-mono text-[11px] tracking-[0.3em] text-ash">TECHNICAL & EVIDENCE-DRIVEN</p>
-        </div>
-        <h3 class="font-display text-3xl mb-6">Research & Technical Consultancy</h3>
-        <ul class="space-y-3 text-ash mb-8">
-          <li class="flex gap-3"><span class="text-ink">—</span> Research & Consultancy</li>
-          <li class="flex gap-3"><span class="text-ink">—</span> Monitoring, Evaluation & Learning (MEL)</li>
-          <li class="flex gap-3"><span class="text-ink">—</span> Data Management & Analytics</li>
-        </ul>
-        <a href="services.html#pillar02" class="inline-block border border-ink px-6 py-3 text-sm font-semibold hover:bg-ink hover:text-white transition">Explore Pillar 02 →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="relative bg-ink text-white py-36 overflow-hidden">
-  <div class="watermark watermark-dark right-[-140px] top-1/2 -translate-y-1/2 w-[680px] h-[680px]"></div>
-  <svg class="absolute right-0 top-0 w-[500px] h-[500px] opacity-[0.06]" viewBox="0 0 500 500" fill="none" aria-hidden="true">
+<!-- ================= PROCESS ================= -->
+<section class="relative bg-ink text-white py-16 md:py-32 overflow-hidden">
+  <div class="watermark watermark-dark inset-0 bg-[length:340px] md:bg-[length:640px]"></div>
+  <svg class="absolute right-[-80px] top-0 w-[320px] md:w-[520px] h-[320px] md:h-[520px] opacity-[0.10]" viewBox="0 0 500 500" fill="none" aria-hidden="true">
     <circle cx="250" cy="250" r="240" stroke="white" stroke-width="1" stroke-dasharray="4 10" class="spin-slow"/>
+    <circle cx="250" cy="250" r="160" stroke="white" stroke-width="0.6" class="spin-rev"/>
   </svg>
-  <div class="section-content max-w-[1440px] mx-auto px-8 grid md:grid-cols-12 gap-16 items-center">
-    <div class="md:col-span-5 reveal">
-      <div class="relative">
-        <div class="absolute -inset-3 border border-white/15"></div>
-        <img src="https://i.ibb.co/ZpK0vPSw/ce0-2.jpg" alt="James Sidney Otuga — Founder & Managing Director" class="relative w-full aspect-[4/5] object-cover">
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8">
+    <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-silver mb-3 md:mb-4 reveal">ACTIVATION DELIVERY</p>
+    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-10 md:mb-16 reveal">Six stages. Full accountability.</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 md:gap-8">
+      <div class="reveal"><span class="font-display text-2xl md:text-3xl text-silver">01</span><p class="text-xs md:text-sm mt-1 md:mt-2">Campaign Planning</p></div>
+      <div class="reveal reveal-delay-1"><span class="font-display text-2xl md:text-3xl text-silver">02</span><p class="text-xs md:text-sm mt-1 md:mt-2">Personnel Mobilisation</p></div>
+      <div class="reveal reveal-delay-2"><span class="font-display text-2xl md:text-3xl text-silver">03</span><p class="text-xs md:text-sm mt-1 md:mt-2">Field Execution</p></div>
+      <div class="reveal reveal-delay-3"><span class="font-display text-2xl md:text-3xl text-silver">04</span><p class="text-xs md:text-sm mt-1 md:mt-2">Quality Monitoring</p></div>
+      <div class="reveal"><span class="font-display text-2xl md:text-3xl text-silver">05</span><p class="text-xs md:text-sm mt-1 md:mt-2">Data Collection & Reporting</p></div>
+      <div class="reveal reveal-delay-1"><span class="font-display text-2xl md:text-3xl text-silver">06</span><p class="text-xs md:text-sm mt-1 md:mt-2">Performance Review</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEADERSHIP ================= -->
+<section id="leadership" class="relative bg-white py-16 md:py-36 overflow-hidden">
+  <div class="watermark watermark-light right-[-160px] top-1/2 -translate-y-1/2 w-[340px] md:w-[680px] h-[340px] md:h-[680px]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8">
+    <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-6 reveal">LEADERSHIP</p>
+    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-10 md:mb-20 max-w-2xl leading-tight reveal">A clear vision, held to account.</h2>
+
+    <div class="grid md:grid-cols-12 gap-8 md:gap-16 items-start">
+      <div class="md:col-span-5 reveal">
+        <div class="relative">
+          <div class="absolute -inset-2 md:-inset-3 border border-gray-200"></div>
+          <img src="ceo.jpg" alt="James Sidney Otuga — Founder & Managing Director" class="relative w-full aspect-[4/5] object-cover" onerror="this.style.display='none'">
+        </div>
+        <p class="font-mono text-[9px] md:text-[10px] tracking-[0.3em] text-ash mt-4 md:mt-6">FOUNDER & MANAGING DIRECTOR</p>
       </div>
+
+      <div class="md:col-span-7 reveal reveal-delay-1">
+        <h3 class="font-display text-3xl md:text-5xl mb-2 md:mb-3">James Sidney Otuga</h3>
+        <p class="font-serif italic text-base md:text-lg text-ash mb-6 md:mb-10">Founder & Managing Director | Sidverge Innovations Limited</p>
+
+        <blockquote class="font-serif text-xl md:text-3xl font-light leading-relaxed border-l-2 border-ink pl-4 md:pl-6 mb-6 md:mb-10">
+          "Our promise is simple: ideas that travel, strategy that holds, and impact that can be measured. We built Sidverge to bring creative execution and rigorous evidence under one roof — so our clients never have to choose between reaching audiences and proving outcomes."
+        </blockquote>
+
+        <div class="space-y-4 md:space-y-6 text-base md:text-lg text-ash leading-relaxed">
+          <p>James Sidney Otuga is a business executive with a strong background in strategic management, research, consultancy and organisational performance. He brings over six years of professional experience in strategic planning, business analysis, stakeholder engagement, programme management and the delivery of complex assignments. His professional background is complemented by expertise in marketing strategy, corporate communications, brand development and business operations.</p>
+          <p>Throughout his career, he has worked with diverse institutions and multidisciplinary teams across the health, education and development sectors, contributing to research, institutional assessments, programme implementation and performance management initiatives across approximately 28 counties in Kenya. This experience has equipped him with a strong understanding of institutional environments, client needs, stakeholder dynamics and results-oriented project delivery.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 md:gap-4 mt-8 md:mt-12">
+          <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20connect%20with%20the%20Managing%20Director%27s%20office."
+             target="_blank" class="bg-ink text-white px-5 md:px-7 py-3 md:py-3.5 text-sm font-semibold hover:bg-ink/90 transition">
+            Connect with the MD's Office
+          </a>
+          <a href="mailto:info@sidverge.com" class="border border-ink px-5 md:px-7 py-3 md:py-3.5 text-sm font-semibold hover:bg-ink hover:text-white transition">
+            info@sidverge.com
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GOVERNANCE ================= -->
+<section class="relative bg-smoke py-16 md:py-32 overflow-hidden">
+  <div class="watermark watermark-light left-[-140px] top-1/2 -translate-y-1/2 w-[360px] md:w-[620px] h-[360px] md:h-[620px]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8">
+    <div class="grid md:grid-cols-12 gap-8 md:gap-12 mb-10 md:mb-20">
+      <div class="md:col-span-5 reveal">
+        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-5">GOVERNANCE</p>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-tight">Dependable delivery, by design.</h2>
+      </div>
+      <div class="md:col-span-7 reveal reveal-delay-1 flex items-end">
+        <p class="text-base md:text-lg text-ash font-light leading-relaxed max-w-xl">Our quality assurance framework embeds eight operational controls across every creative activation and technical assignment.</p>
+      </div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-x-8 md:gap-x-16 gap-y-6 md:gap-y-10">
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal"><span class="font-display text-xs md:text-sm text-ash">01</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Assignment planning</h4><p class="text-sm text-ash">Clear terms of reference, work plans and milestone schedules agreed before mobilisation.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal reveal-delay-1"><span class="font-display text-xs md:text-sm text-ash">02</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Personnel competence</h4><p class="text-sm text-ash">Selection, briefing and role-specific training for every specialist, enumerator and promoter deployed.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal"><span class="font-display text-xs md:text-sm text-ash">03</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Standardised procedures</h4><p class="text-sm text-ash">Consistent field protocols, checklists and documentation templates applied across sites.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal reveal-delay-1"><span class="font-display text-xs md:text-sm text-ash">04</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Supervision</h4><p class="text-sm text-ash">Active oversight by experienced leads during field execution, events and data collection.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal"><span class="font-display text-xs md:text-sm text-ash">05</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Data quality</h4><p class="text-sm text-ash">Structured validation, back-checks and cleaning routines before analysis and reporting.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal reveal-delay-1"><span class="font-display text-xs md:text-sm text-ash">06</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Risk management</h4><p class="text-sm text-ash">Proactive identification of logistical, operational and schedule risks with practical mitigation.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal"><span class="font-display text-xs md:text-sm text-ash">07</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Confidentiality</h4><p class="text-sm text-ash">Strict protection of client records, respondent privacy and sensitive institutional information.</p></div>
+      <div class="border-t border-ink/10 pt-4 md:pt-5 reveal reveal-delay-1"><span class="font-display text-xs md:text-sm text-ash">08</span><h4 class="font-semibold mt-1 md:mt-2 mb-1">Reporting & accountability</h4><p class="text-sm text-ash">Transparent progress updates, verifiable outputs and full ownership of agreed deliverables.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTPRINT ================= -->
+<section class="relative bg-white py-16 md:py-32 overflow-hidden">
+  <div class="watermark watermark-light left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] md:w-[640px] h-[360px] md:h-[640px]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8 grid md:grid-cols-12 gap-8 md:gap-12 items-center">
+    <div class="md:col-span-5 reveal">
+      <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-4">FOOTPRINT</p>
+      <h3 class="font-display text-2xl sm:text-3xl md:text-4xl leading-tight">Kenya-wide. Lean structure. Rapid deployment.</h3>
     </div>
     <div class="md:col-span-7 reveal reveal-delay-1">
-      <p class="font-mono text-[11px] tracking-[0.4em] text-silver mb-4">LEADERSHIP</p>
-      <h2 class="font-display text-4xl md:text-5xl mb-3">James Sidney Otuga</h2>
-      <p class="text-white/50 mb-10 font-serif italic text-lg">Founder & Managing Director | Sidverge Innovations Limited</p>
-      <blockquote class="font-serif text-2xl md:text-3xl font-light leading-relaxed border-l border-silver/50 pl-6 mb-10">
-        "Ideas that travel, strategy that holds, and impact that can be measured — under one roof."
-      </blockquote>
-      <a href="leadership.html" class="inline-block border-b border-white pb-1 text-sm tracking-wide hover:text-silver transition">Read the full profile →</a>
+      <p class="text-base md:text-lg text-ash font-light leading-relaxed">Available for assignments in Nairobi and across all counties through flexible project-based mobilisation and operational partnerships — keeping our cost structure lean while deploying qualified teams rapidly.</p>
     </div>
   </div>
 </section>
 
-<section class="relative bg-white py-36 overflow-hidden">
-  <div class="watermark watermark-light left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px]"></div>
-  <div class="section-content max-w-[1440px] mx-auto px-8">
-    <p class="font-mono text-[11px] tracking-[0.4em] text-ash mb-4 reveal">HOW WE DELIVER</p>
-    <h2 class="font-display text-4xl md:text-5xl mb-16 reveal">Five stages. Full accountability.</h2>
-    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8">
-      <div class="reveal"><span class="font-mono text-xs text-ash">01</span><h4 class="font-semibold mt-2 mb-2">Needs assessment</h4><p class="text-sm text-ash">Clarify objectives, audiences, scope and timelines.</p></div>
-      <div class="reveal reveal-delay-1"><span class="font-mono text-xs text-ash">02</span><h4 class="font-semibold mt-2 mb-2">Resource mobilisation</h4><p class="text-sm text-ash">Assemble specialists, supervisors and partners.</p></div>
-      <div class="reveal reveal-delay-2"><span class="font-mono text-xs text-ash">03</span><h4 class="font-semibold mt-2 mb-2">Implementation</h4><p class="text-sm text-ash">Deploy field operations, activations or data systems.</p></div>
-      <div class="reveal reveal-delay-3"><span class="font-mono text-xs text-ash">04</span><h4 class="font-semibold mt-2 mb-2">Monitoring & QA</h4><p class="text-sm text-ash">Active supervision, spot checks and validation.</p></div>
-      <div class="reveal"><span class="font-mono text-xs text-ash">05</span><h4 class="font-semibold mt-2 mb-2">Reporting & close-out</h4><p class="text-sm text-ash">Verified reports, clean data and handover.</p></div>
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="relative bg-ink text-white py-16 md:py-36 overflow-hidden">
+  <div class="watermark watermark-dark inset-0 bg-[length:340px] md:bg-[length:700px]"></div>
+  <svg class="absolute left-0 bottom-0 w-full h-40 md:h-72 opacity-[0.06] pointer-events-none float-x" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220 C 300 140, 500 260, 800 180 C 1100 100, 1300 220, 1440 160" stroke="white" stroke-width="1"/>
+  </svg>
+
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8">
+    <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-silver mb-3 md:mb-6 reveal">CONTACT</p>
+    <h2 class="font-display text-3xl sm:text-4xl md:text-7xl leading-tight mb-10 md:mb-16 reveal">
+      Let's build something<br><span class="font-serif italic font-normal text-silver text-silver-gradient">measurable.</span>
+    </h2>
+
+    <div class="grid md:grid-cols-12 gap-8 md:gap-16">
+      <div class="md:col-span-5 reveal">
+        <p class="text-white/60 font-light mb-6 md:mb-10 max-w-md">Tell us about your assignment. We respond within one business day.</p>
+        <div class="space-y-4 md:space-y-6 text-sm">
+          <a href="https://wa.me/254729900031" target="_blank" class="contact-link flex items-center gap-3 md:gap-4 text-white/80 hover:text-white transition">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp — 0729 900 031
+          </a>
+          <a href="mailto:info@sidverge.com" class="contact-link flex items-center gap-3 md:gap-4 text-white/80 hover:text-white transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@sidverge.com
+          </a>
+          <p class="text-white/50">Nairobi, Kenya — serving all 46 counties</p>
+        </div>
+      </div>
+
+      <form class="md:col-span-7 space-y-4 md:space-y-5 reveal reveal-delay-1" onsubmit="submitContact(event)">
+        <div class="grid sm:grid-cols-2 gap-4 md:gap-5">
+          <input name="name" required autocomplete="name" placeholder="Full name" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+          <input name="org" required autocomplete="organization" placeholder="Organisation" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4 md:gap-5">
+          <input name="email" required type="email" autocomplete="email" placeholder="Email address" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+          <input name="phone" autocomplete="tel" placeholder="Phone number" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+        </div>
+        <select name="service" required class="w-full bg-ink border-b border-white/25 px-0 py-3 text-white/70">
+          <option value="">Service interest</option>
+          <option>Pillar 01 — Marketing & Brand Solutions</option>
+          <option>Pillar 02 — Research & Technical Consultancy</option>
+          <option>Both pillars</option>
+        </select>
+        <textarea name="message" required rows="4" placeholder="Briefly describe your assignment" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white resize-none"></textarea>
+        <div class="flex flex-wrap items-center gap-4 md:gap-6 pt-2 md:pt-4">
+          <button type="submit" class="bg-white text-ink px-6 md:px-8 py-3.5 md:py-4 font-semibold hover:bg-silverlight transition">Send via WhatsApp →</button>
+          <a href="mailto:info@sidverge.com" class="text-sm text-white/60 hover:text-white transition contact-link">Or email us</a>
+        </div>
+        <p class="text-[11px] text-white/40">Sending opens WhatsApp with your brief pre-filled — you press send. We reply within one business day.</p>
+      </form>
     </div>
   </div>
 </section>
 
-<section class="relative bg-ink text-white py-28 overflow-hidden">
-  <div class="watermark watermark-dark inset-0 bg-[length:420px]"></div>
-  <div class="section-content max-w-[1440px] mx-auto px-8 text-center">
-    <p class="font-serif italic text-2xl md:text-3xl text-white/70 mb-8">Ready to build something measurable?</p>
-    <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment."
-       target="_blank" class="inline-block bg-white text-ink px-10 py-4 font-semibold hover:bg-silverlight transition">
-      Start a Conversation →
-    </a>
-  </div>
-</section>
-
-<footer class="relative bg-black py-14 border-t border-white/10 overflow-hidden">
-  <div class="watermark watermark-dark right-0 top-1/2 -translate-y-1/2 w-[360px] h-[360px] opacity-[0.03]"></div>
-  <div class="section-content max-w-[1440px] mx-auto px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-    <img src="https://i.ibb.co/27FX4Xj6/Whats-App-Image-2026-12-24-at-21-50-47.jpg" alt="Sidverge Innovations Limited" class="h-14 w-auto logo-invert opacity-70">
-    <p class="text-white/40 text-sm italic font-serif">Ideas. Strategy. Impact.</p>
-    <div class="flex items-center gap-6 text-sm text-white/40">
+<!-- ================= FOOTER ================= -->
+<footer class="relative bg-black py-10 md:py-14 border-t border-white/10 overflow-hidden">
+  <div class="watermark watermark-dark right-0 top-1/2 -translate-y-1/2 w-[280px] md:w-[360px] h-[280px] md:h-[360px] opacity-[0.03]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-5 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6">
+    <div class="flex items-center gap-3">
+      <svg viewBox="0 0 40 56" class="h-10 md:h-12 w-auto" aria-label="Sidverge mark" fill="none">
+        <path d="M8 6 C 22 2, 34 6, 30 16 C 26 26, 12 22, 8 30 C 4 38, 16 44, 32 40" stroke="white" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+        <path d="M6 46 C 16 42, 28 44, 32 50" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+      </svg>
+      <span class="leading-none">
+        <span class="block text-white/80 font-display text-[14px] tracking-[0.18em]">SIDVERGE</span>
+        <span class="block text-white/40 font-mono text-[8px] tracking-[0.3em] mt-1">INNOVATIONS LIMITED</span>
+      </span>
+    </div>
+    <p class="text-white/40 text-xs md:text-sm italic font-serif">Ideas. Strategy. Impact.</p>
+    <div class="flex items-center gap-4 md:gap-6 text-xs md:text-sm text-white/40">
       <a href="https://wa.me/254729900031" target="_blank" class="hover:text-silver transition">WhatsApp</a>
       <a href="mailto:info@sidverge.com" class="hover:text-silver transition">Email</a>
       <span>© 2025 Sidverge</span>
@@ -196,22 +473,135 @@
   </div>
 </footer>
 
+<!-- ================= FLOATING WHATSAPP ================= -->
 <a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment."
    target="_blank"
-   class="fixed bottom-7 right-7 z-40 w-14 h-14 bg-ink text-white rounded-full shadow-xl border border-white/15 flex items-center justify-center hover:scale-105 transition softpulse"
+   class="fixed bottom-5 right-5 md:bottom-7 md:right-7 z-40 w-12 h-12 md:w-14 md:h-14 bg-ink text-white rounded-full shadow-xl border border-white/15 flex items-center justify-center hover:scale-105 transition softpulse"
    aria-label="WhatsApp">
-  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  <svg class="w-6 h-6 md:w-7 md:h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 </a>
 
 <script>
+  // ===== MENU =====
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
   mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+  // ===== REVEAL =====
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
+  }, { threshold: 0.08 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // ===== COUNTERS =====
+  const counters = document.querySelectorAll('.counter');
+  const cio = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const el = e.target, target = +el.dataset.target;
+        let n = 0, step = Math.max(1, Math.floor(target / 40));
+        const t = setInterval(() => { n += step; if (n >= target) { n = target; clearInterval(t); } el.textContent = n; }, 30);
+        cio.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(el => cio.observe(el));
+
+  // ===== TYPEWRITER =====
+  (function() {
+    const el = document.getElementById('typewriter');
+    if (!el) return;
+    const text = 'Under one roof.';
+    let i = 0; el.textContent = '';
+    setTimeout(function type() {
+      if (i < text.length) { el.textContent += text[i++]; setTimeout(type, 70); }
+    }, 1400);
+  })();
+
+  // ===== PARTICLES (safe — clears immediately, no white flash) =====
+  (function() {
+    const canvas = document.getElementById('particles');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d', { alpha: true });
+    let particles = [];
+
+    function setup() {
+      const w = canvas.clientWidth;
+      const h = canvas.clientHeight;
+      canvas.width = w * window.devicePixelRatio;
+      canvas.height = h * window.devicePixelRatio;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+    }
+
+    function seed() {
+      particles = [];
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      const count = w < 640 ? 24 : 70;
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * w, y: Math.random() * h,
+          r: Math.random() * 1.4 + 0.4,
+          vx: (Math.random() - 0.5) * 0.3,
+          vy: (Math.random() - 0.5) * 0.3,
+          a: Math.random() * 0.5 + 0.2
+        });
+      }
+    }
+
+    function draw() {
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      ctx.clearRect(0, 0, w, h);
+      for (let i = 0; i < particles.length; i++) {
+        const p = particles[i];
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > w) p.vx *= -1;
+        if (p.y < 0 || p.y > h) p.vy *= -1;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(255,255,255,' + p.a + ')'; ctx.fill();
+        for (let j = i + 1; j < particles.length; j++) {
+          const q = particles[j], dx = p.x - q.x, dy = p.y - q.y;
+          const d = Math.sqrt(dx * dx + dy * dy);
+          if (d < 130) {
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y);
+            ctx.strokeStyle = 'rgba(255,255,255,' + (0.12 * (1 - d / 130)) + ')';
+            ctx.lineWidth = 0.6; ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(draw);
+    }
+
+    function boot() {
+      setup(); seed(); draw();
+    }
+    if (document.readyState === 'complete' || document.readyState === 'interactive') boot();
+    else window.addEventListener('DOMContentLoaded', boot);
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => { setup(); seed(); }, 200);
+    });
+  })();
+
+  // ===== CONTACT FORM =====
+  function submitContact(e) {
+    e.preventDefault();
+    const f = e.target;
+    const msg =
+`*Website Enquiry — Sidverge*
+Name: ${f.name.value}
+Organisation: ${f.org.value}
+Email: ${f.email.value}
+Phone: ${f.phone.value || '—'}
+Service: ${f.service.value}
+Message: ${f.message.value}`;
+    window.open(`https://wa.me/254729900031?text=${encodeURIComponent(msg)}`, '_blank');
+    f.reset();
+  }
 </script>
 </body>
 </html>
