@@ -1,31 +1,26 @@
 <!DOCTYPE html>
-<html lang="en" class="bg-[#0A0A0A]">
+<html lang="en" class="bg-[#0A0A0A] scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sidverge Innovations Limited | Ideas. Strategy. Impact.</title>
-  <meta name="description" content="Sidverge Innovations Limited — creative execution and evidence-driven advisory firm headquartered in Nairobi, Kenya, with mobilisation capacity across all 46 counties.">
-  <meta name="keywords" content="Sidverge Innovations Limited, marketing activations Kenya, research and consultancy Nairobi, MEL Kenya, brand experiences, data analytics Kenya">
+  <meta name="description" content="Sidverge Innovations Limited — multidisciplinary professional services uniting Marketing, Advertising & Brand Activation with Research, Consultancy, MEL & Data Analytics across Africa, Europe, and North America.">
+  <meta name="keywords" content="Sidverge Innovations Limited, Sidney Otuga, Marketing Activations, Research and Consultancy, MEL Framework, Monitoring Evaluation and Learning, Data Analytics, Kenya, DR Congo, Belgium, United States, Ukraine">
   <link rel="canonical" href="https://sidverge.com/">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0A0A0A">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='20' fill='%230A0A0A'/%3E%3Cpath d='M86 24C74 33 50 38 38 45C29 50 28 60 36 65L39 67C37 59 42 54 51 51C67 45 83 37 86 24Z' fill='%23FFFFFF'/%3E%3Cpath d='M44 54C56 59 74 63 83 71C91 79 88 92 75 97C60 103 40 104 30 108C34 97 44 91 58 88C68 86 72 82 70 76C68 71 57 68 41 64C39 60 40 56 44 54Z' fill='%23FFFFFF'/%3E%3C/svg%3E" type="image/svg+xml">
 
-  <!-- OpenGraph / Social Sharing -->
+  <!-- OpenGraph / Social Metadata -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Sidverge Innovations Limited">
   <meta property="og:title" content="Sidverge Innovations Limited | Ideas. Strategy. Impact.">
-  <meta property="og:description" content="Creative execution and evidence-driven advisory under one roof. Serving corporates, government, NGOs and development partners across Kenya.">
+  <meta property="og:description" content="Creative execution and evidence-driven advisory under one roof. Serving corporates, government, NGOs and development partners globally.">
   <meta property="og:url" content="https://sidverge.com/">
-  <meta property="og:image" content="https://sidverge.com/og-image.png">
+  <meta property="og:site_name" content="Sidverge Innovations Limited">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Sidverge Innovations Limited | Ideas. Strategy. Impact.">
-  <meta name="twitter:description" content="Creative execution and evidence-driven advisory across Kenya's 46 counties.">
-  <meta name="twitter:image" content="https://sidverge.com/og-image.png">
+  <meta name="twitter:description" content="Creative execution and evidence-driven advisory across Africa, Europe, and North America.">
 
-  <!-- Structured Data: Organization & ProfessionalService -->
+  <!-- Structured Data: JSON-LD Organization & ProfessionalService -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,13 +30,12 @@
         "@id": "https://sidverge.com/#organization",
         "name": "Sidverge Innovations Limited",
         "url": "https://sidverge.com/",
-        "logo": "https://sidverge.com/logo.png",
         "slogan": "Ideas. Strategy. Impact.",
         "email": "info@sidverge.com",
-        "telephone": "+254729900031",
+        "telephone": "+254731951406",
         "founder": {
           "@type": "Person",
-          "name": "James Sidney Otuga",
+          "name": "Sidney Otuga",
           "jobTitle": "Founder & Managing Director"
         },
         "address": {
@@ -51,9 +45,9 @@
         },
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "+254729900031",
+          "telephone": "+254731951406",
           "contactType": "sales",
-          "areaServed": "KE",
+          "areaServed": ["KE", "CD", "BE", "US", "UA"],
           "availableLanguage": ["en", "sw"]
         }
       },
@@ -63,148 +57,65 @@
         "name": "Sidverge Innovations Limited",
         "url": "https://sidverge.com/",
         "provider": { "@id": "https://sidverge.com/#organization" },
-        "areaServed": {
-          "@type": "Country",
-          "name": "Kenya"
-        },
-        "serviceType": [
-          "Marketing & Brand Activations",
-          "Advertising & Strategic Communications",
-          "Events & Brand Experiences",
-          "Research & Consultancy",
-          "Monitoring, Evaluation & Learning (MEL)",
-          "Data Management & Analytics"
+        "telephone": "+254731951406",
+        "areaServed": [
+          { "@type": "Country", "name": "Kenya" },
+          { "@type": "Country", "name": "Democratic Republic of the Congo" },
+          { "@type": "Country", "name": "Belgium" },
+          { "@type": "Country", "name": "United States" },
+          { "@type": "Country", "name": "Ukraine" }
         ]
       }
     ]
   }
   </script>
 
-  <!-- Tailwind CSS & Google Fonts -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --ink: #0A0A0A;
-      --obsidian: #111111;
-      --white: #FFFFFF;
-      --smoke: #F7F7F7;
-      --ash: #6B6B6B;
-      --silver: #C4C4C4;
-      --silverlight: #E9E9E9;
-    }
-
-    /* Guarantee zero blank white bars anywhere (overscroll, top, gaps, canvas) */
     html, body {
       background-color: #0A0A0A;
-      color: #0A0A0A;
-      margin: 0;
-      padding: 0;
-      overflow-x: hidden;
-      scroll-behavior: smooth;
+      color: #FFFFFF;
       font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
     }
+    ::selection { background: #FFFFFF; color: #0A0A0A; }
+    section[id] { scroll-margin-top: 88px; }
 
-    /* Prevent fixed navbar from overlapping anchored section headings */
-    section[id] {
-      scroll-margin-top: 84px;
-    }
-
-    ::selection {
-      background: #FFFFFF;
-      color: #0A0A0A;
-    }
-
-    /* Typography helpers */
     .font-display { font-family: 'Archivo Black', sans-serif; }
     .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
     .font-mono { font-family: 'JetBrains Mono', monospace; }
 
-    /* Palette helpers */
-    .ink { color: #0A0A0A; }
-    .bg-ink { background-color: #0A0A0A; }
-    .bg-obsidian { background-color: #111111; }
-    .ash { color: #6B6B6B; }
-    .silver { color: #C4C4C4; }
-    .silverlight { color: #E9E9E9; }
-    .bg-smoke { background-color: #F7F7F7; }
-    .rule { height: 1px; background: #D9D9D9; }
-
-    /* Accessible keyboard focus rings */
-    a:focus-visible,
-    button:focus-visible,
-    input:focus-visible,
-    select:focus-visible,
-    textarea:focus-visible {
-      outline: 2px solid #C4C4C4;
+    /* Focus rings for keyboard accessibility */
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid #FFFFFF;
       outline-offset: 3px;
     }
 
-    /* Architectural subtle grid overlay for dark sections */
+    /* Architectural subtle dot/grid background */
     .arch-grid {
       background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 64px 64px;
+        linear-gradient(to right, rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.035) 1px, transparent 1px);
+      background-size: 44px 44px;
     }
 
-    /* Transparent safe canvas */
-    #particles {
-      background: transparent !important;
-      display: block;
-    }
+    /* Canvas safety — strictly transparent */
+    #particles { background: transparent !important; display: block; }
 
-    /* Scroll reveal */
+    /* Smooth reveal */
     .reveal {
       opacity: 0;
       transform: translateY(22px);
-      transition: opacity 0.75s cubic-bezier(.16, 1, .3, 1), transform 0.75s cubic-bezier(.16, 1, .3, 1);
+      transition: opacity 0.7s cubic-bezier(.16,1,.3,1), transform 0.7s cubic-bezier(.16,1,.3,1);
     }
-    .reveal.in {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
 
-    /* Ambient animations */
-    @keyframes spin-slow { to { transform: rotate(360deg); } }
-    .spin-slow { animation: spin-slow 48s linear infinite; transform-origin: center; }
-    @keyframes spin-rev { to { transform: rotate(-360deg); } }
-    .spin-rev { animation: spin-rev 64s linear infinite; transform-origin: center; }
-    @keyframes drift { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
-    .drift { animation: drift 7s ease-in-out infinite; }
-    @keyframes softpulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(196, 196, 196, 0.38); }
-      50% { box-shadow: 0 0 0 12px rgba(196, 196, 196, 0); }
-    }
-    .softpulse { animation: softpulse 2.8s ease-in-out infinite; }
-    @keyframes hubpulse {
-      0% { transform: scale(1); opacity: 0.9; }
-      100% { transform: scale(2.8); opacity: 0; }
-    }
-    .hub-ring {
-      transform-origin: center;
-      transform-box: fill-box;
-      animation: hubpulse 2.6s ease-out infinite;
-    }
-
-    /* Dash animation for vector routes */
-    @keyframes dashflow {
-      to { stroke-dashoffset: -36; }
-    }
-    .dash-flow {
-      stroke-dasharray: 6 6;
-      animation: dashflow 3s linear infinite;
-    }
-
-    /* Marquee with pause-on-hover and focus */
+    /* Marquee */
     @keyframes marquee {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
@@ -212,20 +123,34 @@
     .marquee-track {
       display: flex;
       width: max-content;
-      animation: marquee 32s linear infinite;
+      animation: marquee 30s linear infinite;
     }
     .marquee-wrap:hover .marquee-track,
     .marquee-wrap:focus-within .marquee-track {
       animation-play-state: paused;
     }
 
-    /* Silver shimmer headline */
+    /* SVG Motion */
+    @keyframes spin-slow { to { transform: rotate(360deg); } }
+    .spin-slow { animation: spin-slow 48s linear infinite; transform-origin: center; }
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 40; }
+      to { stroke-dashoffset: 0; }
+    }
+    .dash-flow { stroke-dasharray: 6 6; animation: dash-flow 1.8s linear infinite; }
+
+    @keyframes pulse-ring {
+      0% { r: 8; opacity: 0.9; }
+      100% { r: 22; opacity: 0; }
+    }
+    .hub-ring { animation: pulse-ring 2.4s ease-out infinite; }
+
     @keyframes shimmer {
       0% { background-position: -200% 0; }
       100% { background-position: 200% 0; }
     }
     .text-silver-gradient {
-      background: linear-gradient(90deg, #B5B5B5, #FFFFFF, #B5B5B5);
+      background: linear-gradient(90deg, #A3A3A3, #FFFFFF, #A3A3A3);
       background-size: 200% 100%;
       -webkit-background-clip: text;
       background-clip: text;
@@ -233,688 +158,555 @@
       animation: shimmer 6s linear infinite;
     }
 
-    /* Scanline & Hero beam */
-    @keyframes scanline {
-      0% { transform: translateX(-100%); }
-      100% { transform: translateX(100%); }
-    }
-    .scanline { position: relative; overflow: hidden; }
-    .scanline::after {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; height: 1px; width: 100%;
-      background: linear-gradient(90deg, transparent, #C4C4C4, transparent);
-      animation: scanline 4.5s ease-in-out infinite;
-    }
-
-    @keyframes beam-sweep {
-      0% { transform: translateX(-120%) skewX(-20deg); opacity: 0; }
-      20% { opacity: 0.7; }
-      50% { transform: translateX(140%) skewX(-20deg); opacity: 0; }
-      100% { transform: translateX(140%) skewX(-20deg); opacity: 0; }
-    }
-    .hero-beam {
-      position: absolute; top: 0; left: 0; width: 38%; height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
-      animation: beam-sweep 9.5s ease-in-out infinite;
-      pointer-events: none; z-index: 1;
-    }
-
-    /* Pillar 01 interactive cursor spotlight */
-    .spotlight-card {
-      position: relative;
-      overflow: hidden;
-    }
-    .spotlight-card::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.12), transparent 60%);
-      opacity: 0;
-      transition: opacity 0.35s ease;
-      pointer-events: none;
-      z-index: 1;
-    }
-    .spotlight-card:hover::before {
-      opacity: 1;
-    }
-
-    /* Card elevation */
     .card-lift {
-      transition: transform 0.45s cubic-bezier(.16, 1, .3, 1), box-shadow 0.45s, border-color 0.45s;
+      transition: transform 0.35s cubic-bezier(.16,1,.3,1), border-color 0.35s ease, box-shadow 0.35s ease;
     }
     .card-lift:hover {
       transform: translateY(-6px);
-      box-shadow: 0 28px 56px -28px rgba(0, 0, 0, 0.32);
-    }
-
-    @media (max-width: 640px) {
-      input, select, textarea { font-size: 16px !important; }
+      box-shadow: 0 28px 60px -28px rgba(0,0,0,0.65);
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .spin-slow, .spin-rev, .drift, .softpulse, .text-silver-gradient,
-      .marquee-track, .scanline::after, .hero-beam, .hub-ring, .dash-flow {
+      .marquee-track, .spin-slow, .dash-flow, .hub-ring, .text-silver-gradient, .reveal {
         animation: none !important;
-      }
-      .reveal {
+        transition: none !important;
         opacity: 1 !important;
         transform: none !important;
-        transition: none !important;
       }
     }
   </style>
 </head>
-<body class="bg-[#0A0A0A] antialiased">
+<body class="bg-[#0A0A0A] text-white antialiased">
 
-  <!-- Skip link for keyboard accessibility -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:bg-white focus:text-ink focus:px-4 focus:py-2 focus:rounded-sm focus:font-semibold">
-    Skip to main content
-  </a>
-
-  <!-- ================= NAVIGATION ================= -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-[#0A0A0A]/95 backdrop-blur-md border-b border-white/10">
-    <div class="max-w-[1440px] mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between">
-      <!-- Exact Sidverge Innovations Limited Inline SVG Logo (Nav Lockup) -->
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-[#0A0A0A]/92 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+      <!-- Exact Folded-Ribbon Monogram Logo (Inverted White) -->
       <a href="#top" class="flex items-center gap-3 shrink-0 group" aria-label="Sidverge Innovations Limited — Home">
-        <svg viewBox="0 0 110 92" class="h-10 md:h-11 w-auto transition-transform duration-300 group-hover:scale-105" fill="none" aria-hidden="true">
-          <!-- Sculptural continuous folded ribbon "S" monogram (upper curve + diagonal notch + lower curve) -->
-          <path d="M84 6 C72 16, 44 21, 31 30 C19 38, 18 52, 28 60 L32 54 C28 46, 33 39, 44 35 C63 29, 80 20, 84 6 Z" fill="#FFFFFF"/>
-          <path d="M38 38 C53 43, 73 48, 84 57 C93 65, 90 79, 75 84 C58 89, 34 89, 22 92 C27 81, 38 75, 54 73 C66 71, 71 67, 68 61 C65 55, 52 52, 35 47 C34 43, 35 40, 38 38 Z" fill="#FFFFFF"/>
+        <svg viewBox="0 0 64 64" class="h-9 md:h-10 w-auto text-white transition-transform group-hover:scale-105" fill="none" aria-hidden="true">
+          <path d="M44 10 C 31 12, 16 14, 14 23 C 12 31, 20 34, 28 36" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+          <path d="M23 30 C 34 32, 48 34, 49 43 C 50 51, 35 53, 18 55" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+          <path d="M44 10 C 42 16, 37 21, 30 23" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+          <path d="M24 31 C 21 35, 21 39, 25 41" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="round"/>
         </svg>
-        <div class="flex flex-col leading-none">
-          <span class="font-display text-[17px] md:text-[19px] tracking-[0.14em] text-white">SIDVERGE</span>
+        <div class="leading-none">
+          <span class="block font-display text-[15px] md:text-[17px] tracking-[0.14em] text-white">SIDVERGE</span>
           <span class="flex items-center gap-1.5 mt-1">
-            <span class="w-3 h-[1px] bg-white/50"></span>
-            <span class="font-mono text-[6.5px] md:text-[7px] tracking-[0.26em] text-white/75 uppercase">Innovations Limited</span>
-            <span class="w-3 h-[1px] bg-white/50"></span>
+            <span class="w-2.5 h-[1px] bg-white/40"></span>
+            <span class="font-mono text-[7px] md:text-[8px] tracking-[0.22em] text-white/70">INNOVATIONS LIMITED</span>
+            <span class="w-2.5 h-[1px] bg-white/40"></span>
           </span>
+          <span class="block font-serif italic text-[9px] md:text-[10px] tracking-[0.06em] text-white/55 mt-0.5">Ideas. Strategy. Impact.</span>
         </div>
       </a>
 
+      <!-- Desktop Nav -->
       <nav class="hidden lg:flex items-center gap-7 text-[11px] tracking-[0.18em] uppercase text-white/65" aria-label="Primary navigation">
         <a href="#about" class="hover:text-white transition">About</a>
         <a href="#pillars" class="hover:text-white transition">Pillars</a>
+        <a href="#models" class="hover:text-white transition">MEL &amp; Data</a>
         <a href="#process" class="hover:text-white transition">Process</a>
-        <a href="#case-studies" class="hover:text-white transition">Impact</a>
         <a href="#leadership" class="hover:text-white transition">Leadership</a>
         <a href="#governance" class="hover:text-white transition">Governance</a>
         <a href="#contact" class="hover:text-white transition">Contact</a>
       </nav>
 
-      <a href="#contact" class="hidden md:inline-flex items-center gap-2 bg-white text-ink px-5 py-2.5 rounded-sm text-[12px] font-semibold hover:bg-silverlight transition">
-        Start a Conversation
-      </a>
+      <!-- Desktop Calling + CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:+254731951406" class="inline-flex items-center gap-2 border border-white/25 text-white px-4 py-2 rounded-sm text-[11px] font-mono tracking-wider hover:bg-white/10 transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          0731 951 406
+        </a>
+        <a href="#contact" class="bg-white text-[#0A0A0A] px-5 py-2.5 rounded-sm text-[12px] font-semibold hover:bg-neutral-200 transition">
+          Start a Brief
+        </a>
+      </div>
 
-      <button
-        id="menuBtn"
-        class="lg:hidden text-white p-2 rounded-sm hover:bg-white/10 transition"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="mobileMenu"
-      >
-        <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-        <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-        </svg>
+      <!-- Mobile Menu Toggle -->
+      <button id="menuBtn" type="button" class="lg:hidden text-white p-2 rounded-sm border border-white/15" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
 
-    <!-- Mobile drawer -->
+    <!-- Mobile Drawer -->
     <div id="mobileMenu" class="hidden lg:hidden bg-[#0A0A0A] border-t border-white/10 px-5 py-5 space-y-3 text-sm text-white/80">
       <a href="#about" class="block py-1.5 hover:text-white transition">About</a>
       <a href="#pillars" class="block py-1.5 hover:text-white transition">Pillars</a>
+      <a href="#models" class="block py-1.5 hover:text-white transition">MEL &amp; Data Architecture</a>
       <a href="#process" class="block py-1.5 hover:text-white transition">Process</a>
-      <a href="#case-studies" class="block py-1.5 hover:text-white transition">Impact & Case Studies</a>
       <a href="#leadership" class="block py-1.5 hover:text-white transition">Leadership</a>
       <a href="#governance" class="block py-1.5 hover:text-white transition">Governance</a>
       <a href="#contact" class="block py-1.5 hover:text-white transition">Contact</a>
-      <a href="#contact" class="block font-semibold text-white pt-3 mt-2 border-t border-white/10">Start a Conversation →</a>
+      <div class="pt-3 mt-2 border-t border-white/10 flex flex-col gap-2.5">
+        <a href="tel:+254731951406" class="inline-flex items-center justify-center gap-2 border border-white/30 py-2.5 rounded-sm text-white font-mono text-xs">
+          Call 0731 951 406
+        </a>
+        <a href="#contact" class="inline-flex items-center justify-center bg-white text-[#0A0A0A] py-2.5 rounded-sm font-semibold text-xs">
+          Start a Conversation →
+        </a>
+      </div>
     </div>
   </header>
 
-  <main id="main-content">
+  <main>
     <!-- ================= HERO ================= -->
     <section id="top" class="relative min-h-screen bg-[#0A0A0A] text-white flex items-center overflow-hidden arch-grid">
-      <!-- Interactive mouse-reactive particle constellation canvas -->
       <canvas id="particles" class="absolute inset-0 w-full h-full opacity-75" aria-hidden="true"></canvas>
-      <div class="hero-beam" aria-hidden="true"></div>
 
-      <!-- Large subtle inline SVG watermark of the exact Sidverge folded-ribbon S -->
-      <svg class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] md:w-[680px] h-auto opacity-[0.045] pointer-events-none select-none" viewBox="0 0 110 92" fill="none" aria-hidden="true">
-        <path d="M84 6 C72 16, 44 21, 31 30 C19 38, 18 52, 28 60 L32 54 C28 46, 33 39, 44 35 C63 29, 80 20, 84 6 Z" fill="#FFFFFF"/>
-        <path d="M38 38 C53 43, 73 48, 84 57 C93 65, 90 79, 75 84 C58 89, 34 89, 22 92 C27 81, 38 75, 54 73 C66 71, 71 67, 68 61 C65 55, 52 52, 35 47 C34 43, 35 40, 38 38 Z" fill="#FFFFFF"/>
+      <!-- Subtle Hero Watermark Monogram -->
+      <svg class="absolute right-[-120px] top-1/2 -translate-y-1/2 w-[420px] md:w-[700px] h-[420px] md:h-[700px] text-white opacity-[0.04] pointer-events-none select-none" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M44 10 C 31 12, 16 14, 14 23 C 12 31, 20 34, 28 36" stroke="currentColor" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M23 30 C 34 32, 48 34, 49 43 C 50 51, 35 53, 18 55" stroke="currentColor" stroke-width="6.5" stroke-linecap="round"/>
       </svg>
 
-      <!-- Concentric orbital rings -->
-      <svg class="absolute right-[-160px] top-1/2 -translate-y-1/2 w-[560px] md:w-[900px] h-[560px] md:h-[900px] opacity-[0.16] hidden sm:block pointer-events-none" viewBox="0 0 900 900" fill="none" aria-hidden="true">
-        <circle cx="450" cy="450" r="420" stroke="white" stroke-width="0.75" class="spin-slow" stroke-dasharray="5 12"/>
-        <circle cx="450" cy="450" r="330" stroke="white" stroke-width="0.5" class="spin-rev"/>
-        <circle cx="450" cy="450" r="240" stroke="white" stroke-width="0.5" stroke-dasharray="2 9" class="spin-slow"/>
-        <circle cx="450" cy="450" r="150" stroke="white" stroke-width="0.35"/>
-        <circle cx="450" cy="30" r="4" fill="white" class="spin-slow"/>
-        <path d="M320 270 C 460 220, 520 360, 400 440 C 300 510, 380 650, 560 600" stroke="white" stroke-width="1.2" opacity="0.6" class="drift"/>
-      </svg>
-
-      <div class="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8 pt-28 md:pt-32 pb-16 md:pb-24 w-full">
+      <div class="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8 pt-28 md:pt-32 pb-20 w-full">
         <div class="flex items-center gap-3 mb-6 md:mb-8">
-          <span class="w-2 h-2 rounded-full bg-white animate-pulse" aria-hidden="true"></span>
-          <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-silver">IDEAS. STRATEGY. IMPACT.</p>
+          <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+          <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-300">IDEAS. STRATEGY. IMPACT.</p>
         </div>
 
-        <h1 class="font-display text-[clamp(2.45rem,8vw,6.2rem)] leading-[0.98] max-w-5xl">
+        <h1 class="font-display text-[clamp(2.35rem,7.8vw,6.2rem)] leading-[0.98] max-w-5xl">
           Creative execution.<br>
           <span class="text-white/35">Evidence-driven advisory.</span><br>
           <span class="font-serif italic font-normal text-silver-gradient">Under one roof.</span>
         </h1>
 
-        <p class="mt-6 md:mt-10 text-base md:text-xl text-white/65 max-w-2xl font-light leading-relaxed">
-          Serving corporates, government, NGOs and development partners with nationwide mobilisation capacity across Kenya's 46 counties.
+        <p class="mt-6 md:mt-9 text-base md:text-xl text-white/65 max-w-2xl font-light leading-relaxed">
+          Serving corporates, government, NGOs and development partners across Africa, Europe, and North America.
         </p>
 
-        <div class="mt-8 md:mt-12 flex flex-wrap items-center gap-4 md:gap-6">
-          <a href="#contact" class="relative group bg-white text-ink px-7 md:px-9 py-3.5 md:py-4 rounded-sm font-semibold hover:bg-silverlight transition overflow-hidden">
-            <span class="relative z-10">Start a Conversation</span>
-            <span class="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" aria-hidden="true"></span>
+        <div class="mt-8 md:mt-11 flex flex-wrap items-center gap-4">
+          <a href="#contact" class="bg-white text-[#0A0A0A] px-7 md:px-9 py-3.5 md:py-4 rounded-sm font-semibold hover:bg-neutral-200 transition">
+            Start a Conversation
           </a>
-          <a href="#pillars" class="text-white/75 hover:text-white transition text-sm tracking-wide group">
-            <span>Explore our pillars</span>
-            <span class="ml-1 inline-block group-hover:translate-x-1 transition-transform">→</span>
+          <a href="tel:+254731951406" class="inline-flex items-center gap-2 border border-white/30 text-white px-6 md:px-7 py-3.5 md:py-4 rounded-sm font-medium hover:bg-white/10 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 0731 951 406
+          </a>
+          <a href="#models" class="text-white/75 hover:text-white transition text-sm tracking-wide ml-1">
+            Explore MEL &amp; Data →
           </a>
         </div>
 
-        <!-- Real non-zero initial KPI values -->
-        <div class="mt-12 md:mt-16 pt-6 md:pt-8 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 max-w-2xl gap-6 md:gap-8">
+        <!-- Non-Zero Initial KPI Strip -->
+        <div class="mt-14 md:mt-16 pt-7 border-t border-white/15 grid grid-cols-2 sm:grid-cols-4 max-w-3xl gap-6 md:gap-8">
           <div>
-            <span class="font-display text-2xl md:text-4xl counter" data-target="46">46</span>
-            <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">COUNTIES CAPACITY</p>
+            <span class="font-display text-2xl md:text-4xl text-white">5+</span>
+            <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">COUNTRIES &amp; MARKETS</p>
           </div>
           <div>
-            <span class="font-display text-2xl md:text-4xl counter" data-target="2">2</span>
-            <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">CORE PILLARS</p>
+            <span class="font-display text-2xl md:text-4xl text-white">2</span>
+            <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">PILLARS</p>
           </div>
           <div>
-            <span class="font-display text-2xl md:text-4xl counter" data-target="8">8</span>
+            <span class="font-display text-2xl md:text-4xl text-white">8</span>
             <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">QA CONTROLS</p>
           </div>
           <div>
-            <span class="font-display text-2xl md:text-4xl counter" data-target="28" data-suffix="+">28+</span>
-            <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">COUNTIES TRACK RECORD</p>
+            <span class="font-display text-2xl md:text-4xl text-white">6+</span>
+            <p class="font-mono text-[9px] md:text-[10px] tracking-[0.2em] text-white/50 mt-1">YRS LEADERSHIP</p>
           </div>
         </div>
       </div>
-
-      <div class="absolute bottom-0 inset-x-0 h-px bg-white/10 scanline" aria-hidden="true"></div>
     </section>
 
-    <!-- ================= OBSIDIAN MARQUEE STRIP (No Blank White Bar) ================= -->
+    <!-- ================= OBSIDIAN MARQUEE ================= -->
     <div class="marquee-wrap bg-[#111111] border-y border-white/10 py-3.5 md:py-4 overflow-hidden">
       <div class="marquee-track">
-        <div class="flex items-center gap-10 md:gap-12 px-5 md:px-6 font-mono text-[10px] md:text-xs tracking-[0.3em] text-silver whitespace-nowrap">
+        <div class="flex items-center gap-10 md:gap-12 px-6 font-mono text-[10px] md:text-xs tracking-[0.3em] text-neutral-300 whitespace-nowrap">
           <span class="text-white font-medium">IDEAS.</span><span class="text-white font-medium">STRATEGY.</span><span class="text-white font-medium">IMPACT.</span><span class="text-white/30" aria-hidden="true">●</span>
-          <span>BRAND ACTIVATIONS</span><span class="text-white/30" aria-hidden="true">●</span>
+          <span>MARKETING &amp; BRAND ACTIVATION</span><span class="text-white/30" aria-hidden="true">●</span>
           <span>RESEARCH &amp; CONSULTANCY</span><span class="text-white/30" aria-hidden="true">●</span>
-          <span>MONITORING &amp; EVALUATION</span><span class="text-white/30" aria-hidden="true">●</span>
+          <span>MONITORING, EVALUATION &amp; LEARNING</span><span class="text-white/30" aria-hidden="true">●</span>
           <span>DATA ANALYTICS</span><span class="text-white/30" aria-hidden="true">●</span>
-          <span>KENYA-WIDE DELIVERY</span><span class="text-white/30" aria-hidden="true">●</span>
+          <span>GLOBAL DELIVERY</span><span class="text-white/30" aria-hidden="true">●</span>
         </div>
-        <div class="flex items-center gap-10 md:gap-12 px-5 md:px-6 font-mono text-[10px] md:text-xs tracking-[0.3em] text-silver whitespace-nowrap" aria-hidden="true">
+        <div class="flex items-center gap-10 md:gap-12 px-6 font-mono text-[10px] md:text-xs tracking-[0.3em] text-neutral-300 whitespace-nowrap" aria-hidden="true">
           <span class="text-white font-medium">IDEAS.</span><span class="text-white font-medium">STRATEGY.</span><span class="text-white font-medium">IMPACT.</span><span class="text-white/30">●</span>
-          <span>BRAND ACTIVATIONS</span><span class="text-white/30">●</span>
+          <span>MARKETING &amp; BRAND ACTIVATION</span><span class="text-white/30">●</span>
           <span>RESEARCH &amp; CONSULTANCY</span><span class="text-white/30">●</span>
-          <span>MONITORING &amp; EVALUATION</span><span class="text-white/30">●</span>
+          <span>MONITORING, EVALUATION &amp; LEARNING</span><span class="text-white/30">●</span>
           <span>DATA ANALYTICS</span><span class="text-white/30">●</span>
-          <span>KENYA-WIDE DELIVERY</span><span class="text-white/30">●</span>
+          <span>GLOBAL DELIVERY</span><span class="text-white/30">●</span>
         </div>
       </div>
     </div>
 
-    <!-- ================= ABOUT + KENYA REGIONAL REACH NETWORK SVG ================= -->
-    <section id="about" class="relative bg-white text-ink py-16 md:py-32 overflow-hidden">
+    <!-- ================= ABOUT SIDVERGE (EXACT VERBATIM COPY) ================= -->
+    <section id="about" class="relative bg-[#0A0A0A] text-white py-16 md:py-32 border-b border-white/10">
       <div class="max-w-[1440px] mx-auto px-5 md:px-8 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-        <!-- Editorial Copy -->
         <div class="lg:col-span-6 reveal">
-          <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-4 md:mb-6">ABOUT SIDVERGE</p>
-          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-[1.08] mb-6">
-            One company,<br>two complementary<br>pillars.
+          <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-4">ABOUT SIDVERGE</p>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-[2.6rem] leading-[1.1] mb-6">
+            Two complementary pillars. One integrated approach to delivering impact.
           </h2>
-          <div class="rule w-20 md:w-24 mb-8"></div>
-          <div class="space-y-5 text-base md:text-lg text-ash leading-relaxed">
-            <p>Sidverge Innovations Limited is a multi-sector professional services company delivering integrated creative, technical and evidence-driven solutions across Kenya — with nationwide operational capacity supported by flexible project-based personnel mobilisation and operational partnerships.</p>
-            <p>We serve corporates, government and public institutions, NGOs and development partners. By uniting market-facing execution with rigorous research and data practice under one roof, we help organisations design sharper strategies, reach audiences effectively and measure real outcomes.</p>
+          <div class="h-px w-24 bg-white/25 mb-8"></div>
+          <div class="space-y-4 text-sm sm:text-base text-white/75 leading-relaxed">
+            <p>Sidverge is a multidisciplinary professional services company bringing together strategic thinking, creative intelligence and technical expertise to help individuals, businesses and institutions navigate challenges, unlock opportunities and achieve meaningful results.</p>
+            <p>Our work is anchored in two complementary pillars: Marketing, Advertising &amp; Brand Activation and Research, Consultancy &amp; Data Analytics. Together, these disciplines give us a distinctive perspective, combining an understanding of markets, brands and audiences with the analytical, research and technical capabilities required to inform decisions and drive performance.</p>
+            <p>We approach our work with intellectual rigour, commercial awareness and a practical understanding of the environments in which our clients operate. Whether developing strategic solutions, undertaking complex assignments or supporting organisational objectives, we place emphasis on sound methodology, professional judgement and effective execution.</p>
+            <p>Our clientele spans individuals, entrepreneurs, emerging businesses, SMEs, corporate organisations, government institutions, NGOs and development partners. Across these engagements, we bring together relevant expertise and resources, guided by an appreciation of each client's unique context and expectations.</p>
+            <p>We believe that exceptional professional service goes beyond fulfilling a brief. It requires understanding the bigger picture, asking the right questions, applying the right expertise and remaining accountable for the value delivered.</p>
           </div>
-          <a href="#pillars" class="inline-flex items-center gap-1.5 text-ink text-sm font-semibold hover:text-ash transition mt-8">
-            <span>See what we do</span>
-            <span aria-hidden="true">→</span>
+          <a href="#pillars" class="inline-flex items-center gap-2 text-white text-sm font-semibold hover:text-neutral-300 transition mt-8">
+            <span>See what we do</span><span aria-hidden="true">→</span>
           </a>
         </div>
 
-        <!-- Bespoke Kenya Regional Reach Network SVG Graphic -->
-        <div class="lg:col-span-6 reveal reveal-delay-1">
-          <div class="relative bg-[#0A0A0A] rounded-sm p-6 md:p-8 border border-black/10 shadow-2xl overflow-hidden arch-grid">
+        <!-- Global Client Footprint Arc Network SVG -->
+        <div class="lg:col-span-6 reveal">
+          <div class="bg-[#111111] rounded-sm p-6 md:p-8 border border-white/15 overflow-hidden arch-grid">
             <div class="flex items-center justify-between mb-4">
               <div>
-                <p class="font-mono text-[10px] tracking-[0.3em] text-silver">DEPLOYMENT TOPOLOGY</p>
-                <p class="text-white font-display text-lg mt-0.5">46-County Reach Network</p>
+                <p class="font-mono text-[10px] tracking-[0.3em] text-neutral-400">GLOBAL FOOTPRINT</p>
+                <p class="text-white font-display text-lg mt-0.5">Cross-Border Client Network</p>
               </div>
-              <span class="font-mono text-[10px] bg-white/10 text-white px-2.5 py-1 rounded-sm">HUB: NAIROBI</span>
+              <span class="font-mono text-[10px] bg-white/10 text-white px-2.5 py-1 rounded-sm">3 CONTINENTS</span>
             </div>
 
-            <svg viewBox="0 0 520 380" class="w-full h-auto" role="img" aria-label="Kenya Regional Reach Network showing Nairobi connected to 7 regional clusters">
-              <!-- Subtle outer radar rings centered on Nairobi -->
-              <circle cx="245" cy="220" r="65" stroke="rgba(255,255,255,0.08)" fill="none"/>
-              <circle cx="245" cy="220" r="130" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 6" fill="none"/>
-              <circle cx="245" cy="220" r="195" stroke="rgba(255,255,255,0.04)" fill="none"/>
-
-              <!-- Connection routes from Nairobi (245, 220) to 7 regional clusters -->
-              <g stroke="rgba(255,255,255,0.35)" stroke-width="1.2">
-                <!-- Central -->
-                <line x1="245" y1="220" x2="255" y2="150" stroke-width="1.8" stroke="#FFFFFF"/>
-                <!-- Rift Valley -->
-                <line x1="245" y1="220" x2="155" y2="145" class="dash-flow"/>
-                <!-- Western -->
-                <line x1="245" y1="220" x2="95" y2="180" class="dash-flow"/>
-                <!-- Nyanza -->
-                <line x1="245" y1="220" x2="105" y2="255" class="dash-flow"/>
-                <!-- Eastern -->
-                <line x1="245" y1="220" x2="340" y2="190" class="dash-flow"/>
-                <!-- North Eastern -->
-                <line x1="245" y1="220" x2="410" y2="105" class="dash-flow"/>
-                <!-- Coast -->
-                <line x1="245" y1="220" x2="405" y2="305" stroke-width="1.5" class="dash-flow"/>
+            <svg viewBox="0 0 560 350" class="w-full h-auto" role="img" aria-label="Global Client Footprint Arc Network connecting Kenya hub to DR Congo, Belgium, United States, and Ukraine">
+              <g stroke="rgba(255,255,255,0.06)" stroke-width="0.75" fill="none">
+                <line x1="20" y1="90" x2="540" y2="90"/>
+                <line x1="20" y1="175" x2="540" y2="175" stroke-dasharray="3 5"/>
+                <line x1="20" y1="260" x2="540" y2="260"/>
+                <line x1="140" y1="20" x2="140" y2="330"/>
+                <line x1="280" y1="20" x2="280" y2="330"/>
+                <line x1="420" y1="20" x2="420" y2="330"/>
               </g>
-
-              <!-- Cluster Nodes -->
-              <!-- Central -->
-              <g transform="translate(255,150)">
-                <circle r="6" fill="#FFFFFF"/>
-                <circle r="11" stroke="rgba(255,255,255,0.3)" fill="none"/>
-                <text x="16" y="4" fill="#E5E5E5" font-family="JetBrains Mono, monospace" font-size="10">CENTRAL</text>
+              <g fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)" stroke-width="0.8">
+                <path d="M40 75 Q 95 55, 165 78 Q 185 115, 155 155 Q 115 168, 78 145 Q 45 120, 40 75 Z"/>
+                <path d="M250 58 Q 315 48, 378 65 Q 395 95, 360 118 Q 305 124, 255 106 Z"/>
+                <path d="M255 142 Q 325 135, 365 170 Q 382 225, 345 285 Q 312 315, 285 275 Q 260 225, 255 142 Z"/>
               </g>
-              <!-- Rift Valley -->
-              <g transform="translate(155,145)">
-                <circle r="5" fill="#C4C4C4"/>
-                <text x="-85" y="-10" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="10">RIFT VALLEY</text>
+              <g fill="none">
+                <path d="M352 218 Q 325 198, 298 220" stroke="#FFFFFF" stroke-width="1.6" class="dash-flow"/>
+                <path d="M352 218 Q 295 146, 288 92" stroke="#E5E5E5" stroke-width="1.5" class="dash-flow"/>
+                <path d="M352 218 Q 392 150, 358 90" stroke="#E5E5E5" stroke-width="1.5" class="dash-flow"/>
+                <path d="M352 218 Q 220 88, 112 110" stroke="#FFFFFF" stroke-width="1.6" class="dash-flow"/>
               </g>
-              <!-- Western -->
-              <g transform="translate(95,180)">
-                <circle r="5" fill="#C4C4C4"/>
-                <text x="-60" y="-12" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="10">WESTERN</text>
+              <g transform="translate(112,110)">
+                <circle r="6" fill="#FFFFFF"/><circle r="12" stroke="rgba(255,255,255,0.35)" fill="none"/>
+                <text x="0" y="-18" text-anchor="middle" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9.5">UNITED STATES</text>
               </g>
-              <!-- Nyanza -->
-              <g transform="translate(105,255)">
-                <circle r="5" fill="#C4C4C4"/>
-                <text x="-48" y="20" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="10">NYANZA</text>
+              <g transform="translate(288,92)">
+                <circle r="5.5" fill="#FFFFFF"/><circle r="11" stroke="rgba(255,255,255,0.35)" fill="none"/>
+                <text x="-12" y="-16" text-anchor="end" fill="#E5E5E5" font-family="JetBrains Mono, monospace" font-size="9.5">BELGIUM</text>
               </g>
-              <!-- Eastern -->
-              <g transform="translate(340,190)">
-                <circle r="5" fill="#C4C4C4"/>
-                <text x="12" y="4" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="10">EASTERN</text>
+              <g transform="translate(358,90)">
+                <circle r="5.5" fill="#FFFFFF"/><circle r="11" stroke="rgba(255,255,255,0.35)" fill="none"/>
+                <text x="14" y="-14" text-anchor="start" fill="#E5E5E5" font-family="JetBrains Mono, monospace" font-size="9.5">UKRAINE</text>
               </g>
-              <!-- North Eastern -->
-              <g transform="translate(410,105)">
-                <circle r="5" fill="#C4C4C4"/>
-                <text x="-90" y="-12" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="10">NORTH EASTERN</text>
+              <g transform="translate(298,220)">
+                <circle r="5.5" fill="#D4D4D4"/><circle r="11" stroke="rgba(255,255,255,0.28)" fill="none"/>
+                <text x="-14" y="4" text-anchor="end" fill="#E5E5E5" font-family="JetBrains Mono, monospace" font-size="9.5">DR CONGO</text>
               </g>
-              <!-- Coast -->
-              <g transform="translate(405,305)">
-                <circle r="6" fill="#FFFFFF"/>
-                <circle r="11" stroke="rgba(255,255,255,0.3)" fill="none"/>
-                <text x="-42" y="24" fill="#E5E5E5" font-family="JetBrains Mono, monospace" font-size="10">COAST</text>
-              </g>
-
-              <!-- Nairobi Central Pulsing Hub -->
-              <g transform="translate(245,220)">
-                <circle r="10" fill="none" stroke="#FFFFFF" stroke-width="1.5" class="hub-ring"/>
-                <circle r="9" fill="#FFFFFF"/>
-                <circle r="4" fill="#0A0A0A"/>
-                <rect x="14" y="-10" width="76" height="20" rx="2" fill="#FFFFFF"/>
-                <text x="52" y="3" text-anchor="middle" fill="#0A0A0A" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">NAIROBI</text>
+              <g transform="translate(352,218)">
+                <circle r="11" fill="none" stroke="#FFFFFF" stroke-width="1.5" class="hub-ring"/>
+                <circle r="8" fill="#FFFFFF"/><circle r="3.5" fill="#0A0A0A"/>
+                <rect x="14" y="-10" width="90" height="20" rx="2" fill="#FFFFFF"/>
+                <text x="59" y="3" text-anchor="middle" fill="#0A0A0A" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">KENYA (HUB)</text>
               </g>
             </svg>
 
-            <div class="mt-4 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-white/55">
-              <span>● 28+ COUNTIES TRACK RECORD</span>
-              <span>● 46 COUNTIES MOBILISATION</span>
+            <div class="mt-4 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 font-mono text-[9.5px] text-white/60">
+              <span>● KENYA</span>
+              <span>● DR CONGO</span>
+              <span>● BELGIUM</span>
+              <span>● UNITED STATES</span>
+              <span>● UKRAINE</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= CLIENTS STRIP ================= -->
-    <div class="bg-[#111111] border-y border-white/10">
-      <div class="max-w-[1440px] mx-auto px-5 md:px-8 py-4 md:py-5 flex flex-wrap items-center justify-center gap-x-6 md:gap-x-10 gap-y-2 font-mono text-[9px] md:text-[10px] tracking-[0.25em] md:tracking-[0.3em] text-silver">
-        <span class="text-white font-semibold">CLIENTS SERVED</span>
-        <span>CORPORATES</span><span class="text-white/30" aria-hidden="true">●</span>
-        <span>GOVERNMENT &amp; PUBLIC INSTITUTIONS</span><span class="text-white/30" aria-hidden="true">●</span>
-        <span>NGOS &amp; DEVELOPMENT PARTNERS</span>
-      </div>
-    </div>
-
-    <!-- ================= PILLARS WITH BESPOKE INLINE SVG ARTWORK ================= -->
-    <section id="pillars" class="relative bg-white text-ink py-16 md:py-32 overflow-hidden">
+    <!-- ================= TWO PILLARS ================= -->
+    <section id="pillars" class="relative bg-[#0A0A0A] text-white py-16 md:py-32 border-b border-white/10">
       <div class="max-w-[1440px] mx-auto px-5 md:px-8">
-        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-4 reveal">WHAT WE DO</p>
-        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-10 md:mb-16 reveal">Two pillars. One standard.</h2>
+        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-3 reveal">WHAT WE DO</p>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-12 md:mb-16 reveal">Two pillars. One standard.</h2>
 
         <div class="grid md:grid-cols-2 gap-6 md:gap-8">
-          <!-- Pillar 01: Dark Obsidian + Signal Wave Ripple SVG + Spotlight -->
-          <div class="spotlight-card bg-[#0A0A0A] text-white p-7 md:p-11 rounded-sm card-lift reveal border border-white/10 flex flex-col justify-between min-h-[420px]">
-            <!-- Bespoke Activation Wave / Signal Ripple SVG -->
-            <svg class="absolute -right-12 -bottom-12 w-72 h-72 opacity-20 pointer-events-none" viewBox="0 0 280 280" fill="none" aria-hidden="true">
-              <circle cx="140" cy="140" r="30" stroke="white" stroke-width="1"/>
-              <circle cx="140" cy="140" r="60" stroke="white" stroke-width="0.9" stroke-dasharray="4 6"/>
-              <circle cx="140" cy="140" r="95" stroke="white" stroke-width="0.8"/>
-              <circle cx="140" cy="140" r="130" stroke="white" stroke-width="0.6" stroke-dasharray="2 8"/>
-              <path d="M20 140 Q 80 70, 140 140 T 260 140" stroke="white" stroke-width="1.2" opacity="0.8"/>
-              <path d="M20 160 Q 80 230, 140 160 T 260 160" stroke="white" stroke-width="0.8" opacity="0.5"/>
+          <!-- Pillar 01: Signal-Wave Inline SVG -->
+          <div class="relative bg-[#111111] border border-white/15 p-7 md:p-11 rounded-sm card-lift reveal overflow-hidden flex flex-col justify-between min-h-[380px]">
+            <svg class="absolute right-0 bottom-0 w-72 h-48 opacity-15 pointer-events-none" viewBox="0 0 280 180" fill="none" aria-hidden="true">
+              <path d="M0 140 Q 45 90, 90 120 T 180 95 T 280 40" stroke="#FFFFFF" stroke-width="2"/>
+              <path d="M0 160 Q 55 110, 110 135 T 200 105 T 280 65" stroke="#A3A3A3" stroke-width="1.5"/>
+              <path d="M0 175 Q 65 130, 130 150 T 220 125 T 280 90" stroke="#737373" stroke-width="1"/>
+              <circle cx="248" cy="52" r="24" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="3 4"/>
             </svg>
-
             <div class="relative z-10">
               <div class="flex items-baseline gap-3 mb-5">
-                <span class="font-display text-4xl md:text-6xl text-white/25">01</span>
-                <p class="font-mono text-[10px] md:text-[11px] tracking-[0.3em] text-silver">CREATIVE</p>
+                <span class="font-display text-4xl md:text-6xl text-white/20">01</span>
+                <p class="font-mono text-[10px] md:text-[11px] tracking-[0.3em] text-neutral-300">CREATIVE</p>
               </div>
-              <h3 class="font-display text-2xl md:text-3xl mb-5">Marketing &amp; Brand Solutions</h3>
-              <ul class="space-y-3 text-sm md:text-base text-white/80">
-                <li class="flex items-start gap-2.5"><span class="text-silver mt-1 text-xs">■</span><span>Marketing &amp; Brand Activations</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-silver mt-1 text-xs">■</span><span>Advertising &amp; Strategic Communications</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-silver mt-1 text-xs">■</span><span>Events &amp; Brand Experiences</span></li>
+              <h3 class="font-display text-2xl md:text-3xl mb-5">Marketing, Advertising &amp; Brand Activation</h3>
+              <ul class="space-y-3 text-sm md:text-base text-white/75">
+                <li class="flex items-start gap-2.5"><span class="text-white mt-1 text-xs">■</span><span>Marketing &amp; Brand Activations</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-white mt-1 text-xs">■</span><span>Advertising &amp; Strategic Communications</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-white mt-1 text-xs">■</span><span>Events &amp; Brand Experiences</span></li>
               </ul>
             </div>
-
-            <button
-              type="button"
-              onclick="selectPillar('Pillar 01 — Marketing & Brand Solutions')"
-              class="relative z-10 inline-flex items-center gap-2 mt-10 text-sm font-semibold tracking-wide text-white hover:text-silver transition w-fit"
-            >
-              <span>Discuss Pillar 01</span>
-              <span aria-hidden="true">→</span>
+            <button type="button" onclick="selectPillar('Pillar 01 — Marketing, Advertising & Brand Activation')" class="relative z-10 inline-flex items-center gap-2 mt-10 text-sm font-semibold text-white hover:text-neutral-300 transition w-fit">
+              <span>Discuss Pillar 01</span><span aria-hidden="true">→</span>
             </button>
           </div>
 
-          <!-- Pillar 02: Crisp #F8F8F8 Light Card + Precision Data Matrix SVG -->
-          <div class="relative bg-[#F8F8F8] border-2 border-[#0A0A0A] p-7 md:p-11 rounded-sm card-lift reveal reveal-delay-1 overflow-hidden flex flex-col justify-between min-h-[420px]">
-            <!-- Bespoke Data Matrix / Bar & Scatter Trendline SVG -->
+          <!-- Pillar 02: Data-Matrix Trendline Inline SVG -->
+          <div class="relative bg-[#161616] border border-white/25 p-7 md:p-11 rounded-sm card-lift reveal overflow-hidden flex flex-col justify-between min-h-[380px]">
             <svg class="absolute right-0 bottom-0 w-72 h-52 opacity-15 pointer-events-none" viewBox="0 0 280 200" fill="none" aria-hidden="true">
-              <!-- Bars -->
-              <rect x="30" y="135" width="18" height="45" fill="#0A0A0A"/>
-              <rect x="65" y="105" width="18" height="75" fill="#0A0A0A"/>
-              <rect x="100" y="118" width="18" height="62" fill="#0A0A0A"/>
-              <rect x="135" y="78" width="18" height="102" fill="#0A0A0A"/>
-              <rect x="170" y="90" width="18" height="90" fill="#0A0A0A"/>
-              <rect x="205" y="52" width="18" height="128" fill="#0A0A0A"/>
-              <rect x="240" y="34" width="18" height="146" fill="#0A0A0A"/>
-              <!-- Trendline -->
-              <polyline points="39,125 74,95 109,108 144,68 179,80 214,42 249,24" stroke="#0A0A0A" stroke-width="2.5" fill="none"/>
-              <circle cx="39" cy="125" r="3.5" fill="#0A0A0A"/>
-              <circle cx="144" cy="68" r="3.5" fill="#0A0A0A"/>
-              <circle cx="249" cy="24" r="4.5" fill="#0A0A0A"/>
+              <rect x="30" y="135" width="18" height="45" fill="#FFFFFF"/>
+              <rect x="65" y="105" width="18" height="75" fill="#FFFFFF"/>
+              <rect x="100" y="118" width="18" height="62" fill="#FFFFFF"/>
+              <rect x="135" y="78" width="18" height="102" fill="#FFFFFF"/>
+              <rect x="170" y="90" width="18" height="90" fill="#FFFFFF"/>
+              <rect x="205" y="52" width="18" height="128" fill="#FFFFFF"/>
+              <rect x="240" y="34" width="18" height="146" fill="#FFFFFF"/>
+              <polyline points="39,125 74,95 109,108 144,68 179,80 214,42 249,24" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
             </svg>
-
             <div class="relative z-10">
               <div class="flex items-baseline gap-3 mb-5">
-                <span class="font-display text-4xl md:text-6xl text-black/15">02</span>
-                <p class="font-mono text-[10px] md:text-[11px] tracking-[0.3em] text-ash">EVIDENCE</p>
+                <span class="font-display text-4xl md:text-6xl text-white/20">02</span>
+                <p class="font-mono text-[10px] md:text-[11px] tracking-[0.3em] text-neutral-300">EVIDENCE</p>
               </div>
-              <h3 class="font-display text-2xl md:text-3xl mb-5 text-ink">Research &amp; Technical Consultancy</h3>
-              <ul class="space-y-3 text-sm md:text-base text-ash">
-                <li class="flex items-start gap-2.5"><span class="text-ink mt-1 text-xs">■</span><span>Research &amp; Consultancy</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-ink mt-1 text-xs">■</span><span>Monitoring, Evaluation &amp; Learning (MEL)</span></li>
-                <li class="flex items-start gap-2.5"><span class="text-ink mt-1 text-xs">■</span><span>Data Management &amp; Analytics</span></li>
+              <h3 class="font-display text-2xl md:text-3xl mb-5">Research, Consultancy &amp; Data Analytics</h3>
+              <ul class="space-y-3 text-sm md:text-base text-white/75">
+                <li class="flex items-start gap-2.5"><span class="text-white mt-1 text-xs">■</span><span>Applied Research &amp; Consultancy</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-white mt-1 text-xs">■</span><span>Monitoring, Evaluation &amp; Learning (MEL)</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-white mt-1 text-xs">■</span><span>Data Management &amp; Analytics</span></li>
               </ul>
             </div>
-
-            <button
-              type="button"
-              onclick="selectPillar('Pillar 02 — Research & Technical Consultancy')"
-              class="relative z-10 inline-flex items-center gap-2 mt-10 text-sm font-semibold tracking-wide text-ink hover:text-ash transition w-fit"
-            >
-              <span>Discuss Pillar 02</span>
-              <span aria-hidden="true">→</span>
+            <button type="button" onclick="selectPillar('Pillar 02 — Research, Consultancy & Data Analytics')" class="relative z-10 inline-flex items-center gap-2 mt-10 text-sm font-semibold text-white hover:text-neutral-300 transition w-fit">
+              <span>Discuss Pillar 02</span><span aria-hidden="true">→</span>
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= SIX-STAGE PROCESS WITH INTERACTIVE SVG PROGRESS PATH ================= -->
-    <section id="process" class="relative bg-[#0A0A0A] text-white py-16 md:py-28 overflow-hidden arch-grid">
-      <div class="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8">
-        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-silver mb-3 md:mb-4 reveal">ACTIVATION DELIVERY</p>
-        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-12 md:mb-16 reveal">Six stages. Full accountability.</h2>
-
-        <!-- Horizontal SVG Connector Line (Desktop) -->
-        <div class="hidden lg:block relative h-6 mb-4" aria-hidden="true">
-          <svg viewBox="0 0 1200 24" class="w-full h-6" preserveAspectRatio="none" fill="none">
-            <line x1="20" y1="12" x2="1180" y2="12" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
-            <line x1="20" y1="12" x2="1180" y2="12" stroke="#FFFFFF" stroke-width="1.5" class="dash-flow"/>
-          </svg>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5 md:gap-6">
-          <div class="group border border-white/10 hover:border-white/50 bg-[#111111] p-5 rounded-sm transition-all duration-300 hover:-translate-y-1.5 reveal">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display text-2xl text-silver group-hover:text-white transition">01</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/40 group-hover:bg-white group-hover:shadow-[0_0_12px_#fff] transition"></span>
-            </div>
-            <p class="text-sm font-medium text-white/90">Campaign Planning</p>
-          </div>
-          <div class="group border border-white/10 hover:border-white/50 bg-[#111111] p-5 rounded-sm transition-all duration-300 hover:-translate-y-1.5 reveal reveal-delay-1">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display text-2xl text-silver group-hover:text-white transition">02</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/40 group-hover:bg-white group-hover:shadow-[0_0_12px_#fff] transition"></span>
-            </div>
-            <p class="text-sm font-medium text-white/90">Personnel Mobilisation</p>
-          </div>
-          <div class="group border border-white/10 hover:border-white/50 bg-[#111111] p-5 rounded-sm transition-all duration-300 hover:-translate-y-1.5 reveal reveal-delay-2">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display text-2xl text-silver group-hover:text-white transition">03</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/40 group-hover:bg-white group-hover:shadow-[0_0_12px_#fff] transition"></span>
-            </div>
-            <p class="text-sm font-medium text-white/90">Field Execution</p>
-          </div>
-          <div class="group border border-white/10 hover:border-white/50 bg-[#111111] p-5 rounded-sm transition-all duration-300 hover:-translate-y-1.5 reveal">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display text-2xl text-silver group-hover:text-white transition">04</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/40 group-hover:bg-white group-hover:shadow-[0_0_12px_#fff] transition"></span>
-            </div>
-            <p class="text-sm font-medium text-white/90">Quality Monitoring</p>
-          </div>
-          <div class="group border border-white/10 hover:border-white/50 bg-[#111111] p-5 rounded-sm transition-all duration-300 hover:-translate-y-1.5 reveal reveal-delay-1">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display text-2xl text-silver group-hover:text-white transition">05</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/40 group-hover:bg-white group-hover:shadow-[0_0_12px_#fff] transition"></span>
-            </div>
-            <p class="text-sm font-medium text-white/90">Data Collection &amp; Reporting</p>
-          </div>
-          <div class="group border border-white/10 hover:border-white/50 bg-[#111111] p-5 rounded-sm transition-all duration-300 hover:-translate-y-1.5 reveal reveal-delay-2">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display text-2xl text-silver group-hover:text-white transition">06</span>
-              <span class="w-2.5 h-2.5 rounded-full bg-white/40 group-hover:bg-white group-hover:shadow-[0_0_12px_#fff] transition"></span>
-            </div>
-            <p class="text-sm font-medium text-white/90">Performance Review</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CASE STUDIES / EVIDENCE WITH MINI SPARKLINES ================= -->
-    <section id="case-studies" class="relative bg-smoke text-ink py-16 md:py-32 border-b border-gray-200 overflow-hidden">
+    <!-- ================= RESEARCH, DATA & MEL ARCHITECTURE (3 MODELS) ================= -->
+    <section id="models" class="relative bg-[#0A0A0A] text-white py-16 md:py-32 border-b border-white/10 arch-grid">
       <div class="max-w-[1440px] mx-auto px-5 md:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 md:mb-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 md:mb-16">
           <div class="reveal">
-            <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-4">SELECTED ENGAGEMENTS</p>
-            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-tight">Anonymised impact proof.</h2>
+            <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-3">CORE METHODOLOGY</p>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-tight">Research, Data &amp; MEL Architecture</h2>
           </div>
-          <p class="text-sm md:text-base text-ash max-w-md reveal reveal-delay-1">
-            Illustrative sector assignments demonstrating how our creative and evidence practices work together under strict client confidentiality.
+          <p class="text-sm md:text-base text-white/60 max-w-md reveal">
+            Three illustrative models underpinning our research design, programme evaluations, and executive data pipelines.
           </p>
         </div>
 
-        <div class="grid md:grid-cols-3 gap-6 md:gap-8">
-          <!-- Case 1: Public Health -->
-          <article class="bg-white border border-gray-200 p-7 rounded-sm card-lift flex flex-col justify-between reveal">
+        <!-- Model 1: Theory of Change & Results Chain -->
+        <div class="bg-[#111111] border border-white/15 rounded-sm p-6 md:p-9 mb-6 md:mb-8 reveal">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
             <div>
-              <span class="inline-block font-mono text-[10px] tracking-[0.25em] uppercase text-ink bg-smoke px-2.5 py-1 rounded-sm mb-5">
-                Public Health
-              </span>
-              <h3 class="font-display text-xl mb-3">Multi-County Facility &amp; Community Assessment</h3>
-              <p class="text-sm text-ash leading-relaxed mb-4">
-                <strong class="text-ink font-semibold">Challenge:</strong> Fragmented baseline indicators across rural and peri-urban health facilities delayed programme targeting.
-              </p>
-              <p class="text-sm text-ash leading-relaxed">
-                <strong class="text-ink font-semibold">Methodology:</strong> Mobile CAPI surveys, standardised supervision checklists, and automated back-check validation routines.
-              </p>
+              <span class="font-mono text-[10px] tracking-[0.28em] text-neutral-400">MODEL 01</span>
+              <h3 class="font-display text-xl md:text-2xl mt-1">Theory of Change &amp; Results Chain</h3>
             </div>
-            <div class="mt-6 pt-5 border-t border-gray-200">
-              <svg viewBox="0 0 220 40" class="w-full h-10 mb-3" fill="none" aria-hidden="true">
-                <path d="M2 34 L40 28 L78 24 L116 18 L154 14 L192 8 L218 4" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="218" cy="4" r="3" fill="#0A0A0A"/>
-              </svg>
-              <div class="grid grid-cols-2 gap-4">
-                <div>
-                  <p class="font-display text-2xl text-ink">100%</p>
-                  <p class="font-mono text-[9px] tracking-[0.18em] text-ash mt-0.5">QA VALIDATED DATA</p>
-                </div>
-                <div>
-                  <p class="font-display text-2xl text-ink">14 Days</p>
-                  <p class="font-mono text-[9px] tracking-[0.18em] text-ash mt-0.5">FIELD TO INSIGHT</p>
-                </div>
-              </div>
-            </div>
-          </article>
+            <span class="font-mono text-[10px] border border-white/20 px-2.5 py-1 rounded-sm text-white/70">MEL FRAMEWORK</span>
+          </div>
+          <div class="overflow-x-auto pb-2">
+            <svg viewBox="0 0 1000 175" class="w-full min-w-[680px] h-auto" role="img" aria-label="Theory of Change and Results Chain: Inputs, Activities, Outputs, Outcomes, Impact">
+              <g stroke="rgba(255,255,255,0.45)" stroke-width="1.5" fill="none">
+                <line x1="172" y1="68" x2="206" y2="68" class="dash-flow"/><polyline points="200,62 208,68 200,74"/>
+                <line x1="372" y1="68" x2="406" y2="68" class="dash-flow"/><polyline points="400,62 408,68 400,74"/>
+                <line x1="572" y1="68" x2="606" y2="68" class="dash-flow"/><polyline points="600,62 608,68 600,74"/>
+                <line x1="772" y1="68" x2="806" y2="68" class="dash-flow"/><polyline points="800,62 808,68 800,74"/>
+              </g>
+              <g transform="translate(12,24)">
+                <rect width="160" height="88" rx="4" fill="#0A0A0A" stroke="rgba(255,255,255,0.28)"/>
+                <text x="16" y="26" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="9">01</text>
+                <text x="16" y="48" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="14">INPUTS</text>
+                <text x="16" y="69" fill="#A3A3A3" font-family="Inter, sans-serif" font-size="10">Funding, Teams, Tools</text>
+              </g>
+              <g transform="translate(212,24)">
+                <rect width="160" height="88" rx="4" fill="#0A0A0A" stroke="rgba(255,255,255,0.28)"/>
+                <text x="16" y="26" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="9">02</text>
+                <text x="16" y="48" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="14">ACTIVITIES</text>
+                <text x="16" y="69" fill="#A3A3A3" font-family="Inter, sans-serif" font-size="10">Delivery &amp; Fieldwork</text>
+              </g>
+              <g transform="translate(412,24)">
+                <rect width="160" height="88" rx="4" fill="#0A0A0A" stroke="rgba(255,255,255,0.35)"/>
+                <text x="16" y="26" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="9">03</text>
+                <text x="16" y="48" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="14">OUTPUTS</text>
+                <text x="16" y="69" fill="#A3A3A3" font-family="Inter, sans-serif" font-size="10">Tangible Deliverables</text>
+              </g>
+              <g transform="translate(612,24)">
+                <rect width="160" height="88" rx="4" fill="#0A0A0A" stroke="rgba(255,255,255,0.5)"/>
+                <text x="16" y="26" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="9">04</text>
+                <text x="16" y="48" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="14">OUTCOMES</text>
+                <text x="16" y="69" fill="#A3A3A3" font-family="Inter, sans-serif" font-size="10">System &amp; Behaviour Shift</text>
+              </g>
+              <g transform="translate(812,24)">
+                <rect width="176" height="88" rx="4" fill="#FFFFFF"/>
+                <text x="16" y="26" fill="#525252" font-family="JetBrains Mono, monospace" font-size="9">05</text>
+                <text x="16" y="48" fill="#0A0A0A" font-family="Archivo Black, sans-serif" font-size="14">IMPACT</text>
+                <text x="16" y="69" fill="#404040" font-family="Inter, sans-serif" font-size="10">Sustainable Change</text>
+              </g>
+              <path d="M900 112 L900 148 L92 148 L92 118" stroke="rgba(255,255,255,0.35)" stroke-width="1.2" fill="none" stroke-dasharray="5 5"/>
+              <text x="500" y="164" text-anchor="middle" fill="#D4D4D4" font-family="JetBrains Mono, monospace" font-size="9.5" letter-spacing="1.5">CONTINUOUS LEARNING &amp; ADAPTIVE FEEDBACK LOOP</text>
+            </svg>
+          </div>
+        </div>
 
-          <!-- Case 2: FMCG Activation -->
-          <article class="bg-white border border-gray-200 p-7 rounded-sm card-lift flex flex-col justify-between reveal reveal-delay-1">
-            <div>
-              <span class="inline-block font-mono text-[10px] tracking-[0.25em] uppercase text-ink bg-smoke px-2.5 py-1 rounded-sm mb-5">
-                FMCG Activation
-              </span>
-              <h3 class="font-display text-xl mb-3">Regional Experiential Launch &amp; Field Audit</h3>
-              <p class="text-sm text-ash leading-relaxed mb-4">
-                <strong class="text-ink font-semibold">Challenge:</strong> Driving consistent brand trial across regional hubs while capturing verifiable daily footfall and feedback.
-              </p>
-              <p class="text-sm text-ash leading-relaxed">
-                <strong class="text-ink font-semibold">Methodology:</strong> Trained brand ambassadors, daily supervisor sign-offs, and digital lead capture with sentiment tracking.
-              </p>
-            </div>
-            <div class="mt-6 pt-5 border-t border-gray-200">
-              <svg viewBox="0 0 220 40" class="w-full h-10 mb-3" fill="none" aria-hidden="true">
-                <rect x="6" y="26" width="16" height="12" fill="#D4D4D4"/>
-                <rect x="34" y="20" width="16" height="18" fill="#A3A3A3"/>
-                <rect x="62" y="22" width="16" height="16" fill="#A3A3A3"/>
-                <rect x="90" y="14" width="16" height="24" fill="#525252"/>
-                <rect x="118" y="16" width="16" height="22" fill="#525252"/>
-                <rect x="146" y="8" width="16" height="30" fill="#262626"/>
-                <rect x="174" y="10" width="16" height="28" fill="#0A0A0A"/>
-                <rect x="200" y="4" width="16" height="34" fill="#0A0A0A"/>
-              </svg>
-              <div class="grid grid-cols-2 gap-4">
-                <div>
-                  <p class="font-display text-2xl text-ink">Daily</p>
-                  <p class="font-mono text-[9px] tracking-[0.18em] text-ash mt-0.5">VERIFIED REPORTING</p>
-                </div>
-                <div>
-                  <p class="font-display text-2xl text-ink">Zero</p>
-                  <p class="font-mono text-[9px] tracking-[0.18em] text-ash mt-0.5">UNTRACKED SITES</p>
-                </div>
-              </div>
-            </div>
-          </article>
+        <!-- Model 2 & Model 3 -->
+        <div class="grid lg:grid-cols-2 gap-6 md:gap-8">
+          <!-- Model 2: Applied Research Cycle -->
+          <div class="bg-[#111111] border border-white/15 rounded-sm p-6 md:p-8 reveal">
+            <span class="font-mono text-[10px] tracking-[0.28em] text-neutral-400">MODEL 02</span>
+            <h3 class="font-display text-xl md:text-2xl mt-1 mb-5">Applied Research Cycle</h3>
+            <svg viewBox="0 0 440 280" class="w-full h-auto" role="img" aria-label="Applied Research Cycle: Design, Sampling, Field Collection, Validation, Synthesis">
+              <circle cx="220" cy="140" r="88" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" stroke-dasharray="5 5" fill="none" class="spin-slow"/>
+              <circle cx="220" cy="140" r="46" fill="#0A0A0A" stroke="rgba(255,255,255,0.4)"/>
+              <text x="220" y="137" text-anchor="middle" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="10">MIXED</text>
+              <text x="220" y="151" text-anchor="middle" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="8">METHODS</text>
+              <g font-family="JetBrains Mono, monospace" font-size="9" fill="#FFFFFF">
+                <circle cx="220" cy="52" r="9" fill="#FFFFFF"/>
+                <text x="220" y="30" text-anchor="middle">01 DESIGN</text>
+                <circle cx="304" cy="113" r="8.5" fill="#D4D4D4"/>
+                <text x="320" y="116" text-anchor="start">02 SAMPLING</text>
+                <circle cx="272" cy="211" r="8.5" fill="#D4D4D4"/>
+                <text x="288" y="216" text-anchor="start">03 FIELD COLLECTION</text>
+                <circle cx="168" cy="211" r="8.5" fill="#D4D4D4"/>
+                <text x="152" y="216" text-anchor="end">04 VALIDATION</text>
+                <circle cx="136" cy="113" r="8.5" fill="#FFFFFF"/>
+                <text x="120" y="116" text-anchor="end">05 SYNTHESIS</text>
+              </g>
+            </svg>
+          </div>
 
-          <!-- Case 3: Education MEL -->
-          <article class="bg-white border border-gray-200 p-7 rounded-sm card-lift flex flex-col justify-between reveal reveal-delay-2">
-            <div>
-              <span class="inline-block font-mono text-[10px] tracking-[0.25em] uppercase text-ink bg-smoke px-2.5 py-1 rounded-sm mb-5">
-                Education MEL
-              </span>
-              <h3 class="font-display text-xl mb-3">Institutional Performance &amp; MEL Framework</h3>
-              <p class="text-sm text-ash leading-relaxed mb-4">
-                <strong class="text-ink font-semibold">Challenge:</strong> Leadership needed defensible evidence on stakeholder adoption and operational bottlenecks before scaling.
-              </p>
-              <p class="text-sm text-ash leading-relaxed">
-                <strong class="text-ink font-semibold">Methodology:</strong> Key informant interviews, indicator matrix design, and executive dashboard reporting.
-              </p>
-            </div>
-            <div class="mt-6 pt-5 border-t border-gray-200">
-              <svg viewBox="0 0 220 40" class="w-full h-10 mb-3" fill="none" aria-hidden="true">
-                <path d="M2 30 Q 30 34, 58 20 T 114 16 T 170 10 T 218 6" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="58" cy="20" r="2.5" fill="#0A0A0A"/>
-                <circle cx="114" cy="16" r="2.5" fill="#0A0A0A"/>
-                <circle cx="170" cy="10" r="2.5" fill="#0A0A0A"/>
-                <circle cx="218" cy="6" r="3" fill="#0A0A0A"/>
-              </svg>
-              <div class="grid grid-cols-2 gap-4">
-                <div>
-                  <p class="font-display text-2xl text-ink">360°</p>
-                  <p class="font-mono text-[9px] tracking-[0.18em] text-ash mt-0.5">STAKEHOLDER VIEW</p>
-                </div>
-                <div>
-                  <p class="font-display text-2xl text-ink">8 KPIs</p>
-                  <p class="font-mono text-[9px] tracking-[0.18em] text-ash mt-0.5">TRACKED QUARTERLY</p>
-                </div>
-              </div>
-            </div>
-          </article>
+          <!-- Model 3: Data Analytics & Decision Pipeline -->
+          <div class="bg-[#111111] border border-white/15 rounded-sm p-6 md:p-8 reveal">
+            <span class="font-mono text-[10px] tracking-[0.28em] text-neutral-400">MODEL 03</span>
+            <h3 class="font-display text-xl md:text-2xl mt-1 mb-5">Data Analytics &amp; Decision Pipeline</h3>
+            <svg viewBox="0 0 460 280" class="w-full h-auto" role="img" aria-label="Data Analytics Pipeline: Ingest, Clean & QA, Model, Visualise, Decision">
+              <rect x="10" y="16" width="440" height="122" rx="4" fill="#0A0A0A" stroke="rgba(255,255,255,0.16)"/>
+              <text x="26" y="36" fill="#A3A3A3" font-family="JetBrains Mono, monospace" font-size="8.5">SIGNAL DISTRIBUTION &amp; CONFIDENCE CURVE</text>
+              <g fill="rgba(255,255,255,0.18)">
+                <rect x="44" y="102" width="24" height="22"/><rect x="78" y="88" width="24" height="36"/>
+                <rect x="112" y="68" width="24" height="56"/><rect x="146" y="48" width="24" height="76" fill="rgba(255,255,255,0.45)"/>
+                <rect x="180" y="60" width="24" height="64"/><rect x="214" y="76" width="24" height="48"/>
+                <rect x="248" y="92" width="24" height="32"/><rect x="282" y="106" width="24" height="18"/>
+                <rect x="316" y="96" width="24" height="28"/><rect x="350" y="80" width="24" height="44"/>
+                <rect x="384" y="64" width="24" height="60"/>
+              </g>
+              <path d="M40 116 Q 100 84, 158 44 Q 216 86, 294 114 Q 350 96, 408 58" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+
+              <g font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">
+                <rect x="10" y="164" width="76" height="84" rx="3" fill="#0A0A0A" stroke="rgba(255,255,255,0.22)"/>
+                <text x="48" y="203" fill="#FFFFFF">INGEST</text>
+                <text x="48" y="218" fill="#A3A3A3">01</text>
+
+                <rect x="101" y="164" width="76" height="84" rx="3" fill="#0A0A0A" stroke="rgba(255,255,255,0.3)"/>
+                <text x="139" y="203" fill="#FFFFFF">CLEAN &amp; QA</text>
+                <text x="139" y="218" fill="#A3A3A3">02</text>
+
+                <rect x="192" y="164" width="76" height="84" rx="3" fill="#0A0A0A" stroke="rgba(255,255,255,0.4)"/>
+                <text x="230" y="203" fill="#FFFFFF">MODEL</text>
+                <text x="230" y="218" fill="#A3A3A3">03</text>
+
+                <rect x="283" y="164" width="76" height="84" rx="3" fill="#0A0A0A" stroke="rgba(255,255,255,0.5)"/>
+                <text x="321" y="203" fill="#FFFFFF">VISUALISE</text>
+                <text x="321" y="218" fill="#A3A3A3">04</text>
+
+                <rect x="374" y="164" width="76" height="84" rx="3" fill="#FFFFFF"/>
+                <text x="412" y="203" fill="#0A0A0A" font-weight="700">DECISION</text>
+                <text x="412" y="218" fill="#404040">05</text>
+              </g>
+            </svg>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= LEADERSHIP ================= -->
-    <section id="leadership" class="relative bg-white text-ink py-16 md:py-32 overflow-hidden">
+    <!-- ================= SIX-STAGE ACTIVATION DELIVERY ================= -->
+    <section id="process" class="relative bg-[#0E0E0E] text-white py-16 md:py-28 border-b border-white/10">
       <div class="max-w-[1440px] mx-auto px-5 md:px-8">
-        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3 md:mb-6 reveal">LEADERSHIP</p>
-        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-10 md:mb-16 max-w-2xl leading-tight reveal">A clear vision, held to account.</h2>
+        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-3 reveal">ACTIVATION DELIVERY</p>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-12 reveal">Six stages. Full accountability.</h2>
 
-        <div class="grid md:grid-cols-12 gap-8 md:gap-16 items-start">
+        <div class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6">
+          <div class="hidden lg:block absolute top-5 left-0 right-0 h-px bg-white/20" aria-hidden="true"></div>
+          <div class="relative reveal">
+            <div class="w-10 h-10 rounded-full bg-white text-[#0A0A0A] font-display text-sm flex items-center justify-center mb-4">01</div>
+            <h3 class="font-semibold text-sm mb-1">Campaign Planning</h3>
+            <p class="text-xs text-white/55">Scope, KPIs &amp; work plan alignment.</p>
+          </div>
+          <div class="relative reveal">
+            <div class="w-10 h-10 rounded-full bg-[#1A1A1A] border border-white/30 text-white font-display text-sm flex items-center justify-center mb-4">02</div>
+            <h3 class="font-semibold text-sm mb-1">Personnel Mobilisation</h3>
+            <p class="text-xs text-white/55">Role-specific briefing &amp; deployment.</p>
+          </div>
+          <div class="relative reveal">
+            <div class="w-10 h-10 rounded-full bg-[#1A1A1A] border border-white/30 text-white font-display text-sm flex items-center justify-center mb-4">03</div>
+            <h3 class="font-semibold text-sm mb-1">Field Execution</h3>
+            <p class="text-xs text-white/55">Structured delivery across target sites.</p>
+          </div>
+          <div class="relative reveal">
+            <div class="w-10 h-10 rounded-full bg-[#1A1A1A] border border-white/30 text-white font-display text-sm flex items-center justify-center mb-4">04</div>
+            <h3 class="font-semibold text-sm mb-1">Quality Monitoring</h3>
+            <p class="text-xs text-white/55">Active supervision &amp; compliance checks.</p>
+          </div>
+          <div class="relative reveal">
+            <div class="w-10 h-10 rounded-full bg-[#1A1A1A] border border-white/30 text-white font-display text-sm flex items-center justify-center mb-4">05</div>
+            <h3 class="font-semibold text-sm mb-1">Data &amp; Reporting</h3>
+            <p class="text-xs text-white/55">Validated metrics &amp; evidence packs.</p>
+          </div>
+          <div class="relative reveal">
+            <div class="w-10 h-10 rounded-full bg-white text-[#0A0A0A] font-display text-sm flex items-center justify-center mb-4">06</div>
+            <h3 class="font-semibold text-sm mb-1">Performance Review</h3>
+            <p class="text-xs text-white/55">Outcome evaluation &amp; learning loop.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LEADERSHIP (EXACT VERBATIM BIO, SIDNEY OTUGA) ================= -->
+    <section id="leadership" class="relative bg-[#0A0A0A] text-white py-16 md:py-32 border-b border-white/10">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-8">
+        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-3 reveal">LEADERSHIP</p>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl mb-12 md:mb-16 max-w-2xl reveal">A clear vision, held to account.</h2>
+
+        <div class="grid md:grid-cols-12 gap-10 md:gap-14 items-start">
           <div class="md:col-span-5 reveal">
-            <div class="relative bg-[#0A0A0A] aspect-[4/5] overflow-hidden rounded-sm shadow-xl">
-              <div class="absolute inset-0 border border-black/10 pointer-events-none z-10"></div>
+            <div class="relative rounded-sm overflow-hidden border border-white/15 bg-[#111111] aspect-[4/5]">
               <img
-                src="ceo.jpg"
-                alt="James Sidney Otuga — Founder &amp; Managing Director"
-                class="w-full h-full object-cover object-top"
+                src="ceo3.jpeg"
+                alt="Sidney Otuga — Founder &amp; Managing Director"
+                class="relative w-full h-full object-cover object-top grayscale contrast-105"
                 onerror="this.classList.add('hidden'); document.getElementById('ceo-fallback').classList.remove('hidden');"
               >
-              <div id="ceo-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-[#0A0A0A] text-white p-8 text-center">
-                <span class="font-display text-5xl tracking-[0.12em] text-white/90">JSO</span>
-                <span class="font-mono text-[10px] tracking-[0.3em] text-silver mt-4">JAMES SIDNEY OTUGA</span>
+              <div id="ceo-fallback" class="hidden w-full h-full flex flex-col items-center justify-center bg-[#111111] text-white p-8 text-center">
+                <svg viewBox="0 0 80 80" class="w-24 h-24 mb-4" aria-hidden="true">
+                  <rect x="4" y="4" width="72" height="72" rx="4" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+                  <text x="40" y="49" text-anchor="middle" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="28">SO</text>
+                </svg>
+                <span class="font-mono text-[10px] tracking-[0.3em] text-neutral-400">SIDNEY OTUGA</span>
               </div>
             </div>
-            <p class="font-mono text-[10px] tracking-[0.3em] text-ash mt-5">FOUNDER &amp; MANAGING DIRECTOR</p>
+            <p class="font-mono text-[10px] tracking-[0.3em] text-neutral-400 mt-4">FOUNDER &amp; MANAGING DIRECTOR</p>
           </div>
 
-          <div class="md:col-span-7 reveal reveal-delay-1">
-            <h3 class="font-display text-3xl md:text-5xl mb-2">James Sidney Otuga</h3>
-            <p class="font-serif italic text-base md:text-lg text-ash mb-6 md:mb-8">Founder &amp; Managing Director | Sidverge Innovations Limited</p>
+          <div class="md:col-span-7 reveal">
+            <h3 class="font-display text-3xl md:text-5xl mb-2">SIDNEY OTUGA</h3>
+            <p class="font-serif italic text-lg md:text-xl text-neutral-400 mb-8">Founder &amp; Managing Director</p>
 
-            <blockquote class="font-serif text-xl md:text-3xl font-light leading-relaxed border-l-2 border-ink pl-4 md:pl-6 mb-6 md:mb-8 text-ink">
-              "Our promise is simple: ideas that travel, strategy that holds, and impact that can be measured. We built Sidverge to bring creative execution and rigorous evidence under one roof — so our clients never have to choose between reaching audiences and proving outcomes."
-            </blockquote>
-
-            <div class="space-y-4 text-base md:text-lg text-ash leading-relaxed">
-              <p>James Sidney Otuga is a business executive with a strong background in strategic management, research, consultancy and organisational performance. He brings over six years of professional experience in strategic planning, business analysis, stakeholder engagement, programme management and the delivery of complex assignments. His professional background is complemented by expertise in marketing strategy, corporate communications, brand development and business operations.</p>
-              <p>Throughout his career, he has worked with diverse institutions and multidisciplinary teams across the health, education and development sectors, contributing to research, institutional assessments, programme implementation and performance management initiatives across approximately 28 counties in Kenya — providing the grounded track record behind Sidverge's 46-county mobilisation capacity.</p>
+            <div class="space-y-4 text-sm sm:text-base text-white/75 leading-relaxed">
+              <p>Sidney Otuga is a business executive and research and consultancy professional with a strong background in strategic management, organisational performance, applied research and programme management.</p>
+              <p>His professional experience spans diverse sectors, including health, education, economic empowerment and community development. He has worked with institutions, multidisciplinary teams and stakeholders across multiple counties in Kenya, contributing to research, institutional assessments, programme implementation, performance management and development initiatives.</p>
+              <p>His professional expertise encompasses strategic planning, business analysis, research management, monitoring, evaluation and learning, data-driven decision-making, stakeholder engagement and corporate communications. This breadth of experience gives him a multidisciplinary perspective on organisational challenges, institutional dynamics and the practical considerations that shape programme and business performance.</p>
+              <p>As Founder and Managing Director of Sidverge, he provides the company's strategic and executive leadership, directing its business development, client relationships, partnerships and professional service delivery. His vision is to build a professional services firm that combines creative intelligence, analytical rigour and technical expertise to deliver relevant, high-quality solutions and lasting value to its clients.</p>
             </div>
 
-            <div class="flex flex-wrap gap-3 md:gap-4 mt-8 md:mt-10">
-              <a
-                href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20connect%20with%20the%20Managing%20Director%27s%20office."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="bg-ink text-white px-6 py-3.5 rounded-sm text-sm font-semibold hover:bg-ink/90 transition"
-              >
-                Connect with the MD's Office
+            <div class="flex flex-wrap gap-3 mt-10">
+              <a href="tel:+254731951406" class="bg-white text-[#0A0A0A] px-6 py-3 rounded-sm text-sm font-semibold hover:bg-neutral-200 transition">
+                Call MD's Office
               </a>
-              <a
-                href="mailto:info@sidverge.com"
-                class="border border-ink px-6 py-3.5 rounded-sm text-sm font-semibold hover:bg-ink hover:text-white transition"
-              >
+              <a href="https://wa.me/254731951406?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20connect%20with%20Sidney%20Otuga%27s%20office." target="_blank" rel="noopener noreferrer" class="border border-white/30 text-white px-6 py-3 rounded-sm text-sm font-semibold hover:bg-white/10 transition">
+                WhatsApp
+              </a>
+              <a href="mailto:info@sidverge.com" class="border border-white/30 text-white px-6 py-3 rounded-sm text-sm font-semibold hover:bg-white/10 transition">
                 info@sidverge.com
               </a>
             </div>
@@ -923,95 +715,83 @@
       </div>
     </section>
 
-    <!-- ================= GOVERNANCE + 8-POINT QA ASSURANCE RADAR SVG ================= -->
-    <section id="governance" class="relative bg-smoke text-ink py-16 md:py-32 overflow-hidden">
-      <div class="max-w-[1440px] mx-auto px-5 md:px-8">
-        <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-          <!-- Left: Bespoke 8-Point QA Assurance Radar/Ring SVG -->
-          <div class="lg:col-span-5 reveal">
-            <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-ash mb-3">GOVERNANCE</p>
-            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-tight mb-4">Dependable delivery, by design.</h2>
-            <p class="text-sm md:text-base text-ash leading-relaxed mb-8">Our quality assurance framework embeds eight operational controls across every creative activation and technical assignment.</p>
+    <!-- ================= GOVERNANCE / 8 QA CONTROLS + RADAR SVG ================= -->
+    <section id="governance" class="relative bg-[#0E0E0E] text-white py-16 md:py-32 border-b border-white/10">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-8 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 reveal">
+          <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-3">GOVERNANCE</p>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl leading-tight mb-4">Dependable delivery, by design.</h2>
+          <p class="text-sm md:text-base text-white/60 mb-8">Eight operational quality-assurance controls embedded across every assignment.</p>
 
-            <div class="bg-[#0A0A0A] rounded-sm p-6 border border-black/10 shadow-xl">
-              <svg viewBox="0 0 320 320" class="w-full max-w-[300px] mx-auto h-auto" role="img" aria-label="8-Point QA Assurance Radar">
-                <!-- Concentric octagon grid -->
-                <circle cx="160" cy="160" r="115" stroke="rgba(255,255,255,0.12)" fill="none"/>
-                <circle cx="160" cy="160" r="80" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 4" fill="none"/>
-                <circle cx="160" cy="160" r="45" stroke="rgba(255,255,255,0.08)" fill="none"/>
-                <!-- Spokes -->
-                <g stroke="rgba(255,255,255,0.15)" stroke-width="1">
-                  <line x1="160" y1="45" x2="160" y2="275"/>
-                  <line x1="45" y1="160" x2="275" y2="160"/>
-                  <line x1="79" y1="79" x2="241" y2="241"/>
-                  <line x1="241" y1="79" x2="79" y2="241"/>
-                </g>
-                <!-- Active Assurance Polygon -->
-                <polygon points="160,55 232,88 265,160 232,232 160,265 88,232 55,160 88,88" fill="rgba(255,255,255,0.12)" stroke="#FFFFFF" stroke-width="1.5"/>
-                <!-- Center Mark -->
-                <circle cx="160" cy="160" r="24" fill="#FFFFFF"/>
-                <text x="160" y="157" text-anchor="middle" fill="#0A0A0A" font-family="Archivo Black, sans-serif" font-size="13">8/8</text>
-                <text x="160" y="170" text-anchor="middle" fill="#0A0A0A" font-family="JetBrains Mono, monospace" font-size="7">QA CORE</text>
-                <!-- Numbered Outer Nodes -->
-                <g font-family="JetBrains Mono, monospace" font-size="10" fill="#FFFFFF" text-anchor="middle">
-                  <text x="160" y="34">01</text>
-                  <text x="255" y="76">02</text>
-                  <text x="292" y="164">03</text>
-                  <text x="255" y="252">04</text>
-                  <text x="160" y="294">05</text>
-                  <text x="65" y="252">06</text>
-                  <text x="28" y="164">07</text>
-                  <text x="65" y="76">08</text>
-                </g>
-              </svg>
-            </div>
+          <!-- 8-Point QA Assurance Radar SVG -->
+          <div class="bg-[#0A0A0A] border border-white/15 rounded-sm p-6">
+            <svg viewBox="0 0 320 320" class="w-full max-w-[290px] mx-auto h-auto" role="img" aria-label="8-Point QA Assurance Radar">
+              <g stroke="rgba(255,255,255,0.12)" fill="none">
+                <polygon points="160,36 248,72 284,160 248,248 160,284 72,248 36,160 72,72"/>
+                <polygon points="160,72 222,98 248,160 222,222 160,248 98,222 72,160 98,98"/>
+                <polygon points="160,108 196,124 212,160 196,196 160,212 124,196 108,160 124,124"/>
+                <line x1="160" y1="36" x2="160" y2="284"/>
+                <line x1="36" y1="160" x2="284" y2="160"/>
+                <line x1="72" y1="72" x2="248" y2="248"/>
+                <line x1="248" y1="72" x2="72" y2="248"/>
+              </g>
+              <polygon points="160,46 238,82 270,160 234,234 160,272 86,234 52,160 88,88" fill="rgba(255,255,255,0.12)" stroke="#FFFFFF" stroke-width="2"/>
+              <g fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle">
+                <text x="160" y="24">01 PLAN</text>
+                <text x="268" y="68">02 TEAM</text>
+                <text x="302" y="164">03 SOPs</text>
+                <text x="268" y="262">04 LEAD</text>
+                <text x="160" y="304">05 DATA QA</text>
+                <text x="52" y="262">06 RISK</text>
+                <text x="18" y="164">07 PRIVACY</text>
+                <text x="52" y="68">08 REPORT</text>
+              </g>
+            </svg>
           </div>
+        </div>
 
-          <!-- Right: 8 Operational Controls -->
-          <div class="lg:col-span-7 grid sm:grid-cols-2 gap-x-8 gap-y-7">
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal"><span class="font-display text-xs text-ash">01</span><h4 class="font-semibold mt-1 mb-1">Assignment planning</h4><p class="text-sm text-ash">Clear terms of reference, work plans and milestone schedules agreed before mobilisation.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal reveal-delay-1"><span class="font-display text-xs text-ash">02</span><h4 class="font-semibold mt-1 mb-1">Personnel competence</h4><p class="text-sm text-ash">Selection, briefing and role-specific training for every specialist, enumerator and promoter deployed.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal"><span class="font-display text-xs text-ash">03</span><h4 class="font-semibold mt-1 mb-1">Standardised procedures</h4><p class="text-sm text-ash">Consistent field protocols, checklists and documentation templates applied across sites.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal reveal-delay-1"><span class="font-display text-xs text-ash">04</span><h4 class="font-semibold mt-1 mb-1">Supervision</h4><p class="text-sm text-ash">Active oversight by experienced leads during field execution, events and data collection.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal"><span class="font-display text-xs text-ash">05</span><h4 class="font-semibold mt-1 mb-1">Data quality</h4><p class="text-sm text-ash">Structured validation, back-checks and cleaning routines before analysis and reporting.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal reveal-delay-1"><span class="font-display text-xs text-ash">06</span><h4 class="font-semibold mt-1 mb-1">Risk management</h4><p class="text-sm text-ash">Proactive identification of logistical, operational and schedule risks with practical mitigation.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal"><span class="font-display text-xs text-ash">07</span><h4 class="font-semibold mt-1 mb-1">Confidentiality</h4><p class="text-sm text-ash">Strict protection of client records, respondent privacy and sensitive institutional information.</p></div>
-            <div class="border-t border-ink/20 hover:border-ink transition pt-4 reveal reveal-delay-1"><span class="font-display text-xs text-ash">08</span><h4 class="font-semibold mt-1 mb-1">Reporting &amp; accountability</h4><p class="text-sm text-ash">Transparent progress updates, verifiable outputs and full ownership of agreed deliverables.</p></div>
-          </div>
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-x-10 gap-y-7 reveal">
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">01</span><h3 class="font-semibold mt-1 mb-1">Assignment planning</h3><p class="text-sm text-white/60">Clear terms of reference, work plans and milestone schedules agreed upfront.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">02</span><h3 class="font-semibold mt-1 mb-1">Personnel competence</h3><p class="text-sm text-white/60">Selection, briefing and role-specific training for every deployed specialist.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">03</span><h3 class="font-semibold mt-1 mb-1">Standardised procedures</h3><p class="text-sm text-white/60">Consistent field protocols, checklists and templates across all sites.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">04</span><h3 class="font-semibold mt-1 mb-1">Supervision</h3><p class="text-sm text-white/60">Active oversight by experienced leads during execution and data collection.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">05</span><h3 class="font-semibold mt-1 mb-1">Data quality</h3><p class="text-sm text-white/60">Structured validation, back-checks and cleaning routines before reporting.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">06</span><h3 class="font-semibold mt-1 mb-1">Risk management</h3><p class="text-sm text-white/60">Proactive identification of operational risks with practical mitigation.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">07</span><h3 class="font-semibold mt-1 mb-1">Confidentiality</h3><p class="text-sm text-white/60">Strict protection of client records, respondent privacy and sensitive data.</p></div>
+          <div class="border-t border-white/15 pt-4"><span class="font-mono text-xs text-neutral-400">08</span><h3 class="font-semibold mt-1 mb-1">Reporting &amp; accountability</h3><p class="text-sm text-white/60">Transparent progress updates and full ownership of agreed deliverables.</p></div>
         </div>
       </div>
     </section>
 
     <!-- ================= CONTACT & BRIEF INTAKE ================= -->
-    <section id="contact" class="relative bg-[#0A0A0A] text-white py-16 md:py-32 overflow-hidden arch-grid">
-      <div class="relative z-10 max-w-[1440px] mx-auto px-5 md:px-8">
-        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-silver mb-3 md:mb-5 reveal">CONTACT</p>
-        <h2 class="font-display text-3xl sm:text-4xl md:text-6xl leading-tight mb-10 md:mb-14 reveal">
-          Let's build something<br><span class="font-serif italic font-normal text-silver-gradient">measurable.</span>
+    <section id="contact" class="relative bg-[#0A0A0A] text-white py-16 md:py-32">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-8">
+        <p class="font-mono text-[10px] md:text-[11px] tracking-[0.4em] text-neutral-400 mb-3 reveal">CONTACT</p>
+        <h2 class="font-display text-3xl sm:text-5xl md:text-6xl leading-tight mb-12 reveal">
+          Let's build something <span class="font-serif italic font-normal text-silver-gradient">measurable.</span>
         </h2>
 
-        <div class="grid md:grid-cols-12 gap-8 md:gap-16">
-          <div class="md:col-span-5 reveal">
-            <p class="text-white/65 font-light mb-8 max-w-md leading-relaxed">
-              Share your brief using the form or fast-track directly on WhatsApp. We respond within one business day.
-            </p>
-            <div class="space-y-4 text-sm">
-              <a href="https://wa.me/254729900031" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 text-white/85 hover:text-white transition">
-                <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-                <span>WhatsApp — 0729 900 031</span>
-              </a>
-              <a href="mailto:info@sidverge.com" class="flex items-center gap-3.5 text-white/85 hover:text-white transition">
-                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                <span>info@sidverge.com</span>
-              </a>
-              <p class="text-white/50 pt-2">Nairobi, Kenya — nationwide mobilisation across 46 counties</p>
-            </div>
+        <div class="grid md:grid-cols-12 gap-12">
+          <div class="md:col-span-5 space-y-5 text-sm reveal">
+            <p class="text-white/65 max-w-md text-base">Share your assignment brief and receive a reference ID immediately. We respond within one business day.</p>
+            <a href="tel:+254731951406" class="flex items-center gap-3.5 text-white/85 hover:text-white transition">
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Call — 0731 951 406</span>
+            </a>
+            <a href="https://wa.me/254731951406" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 text-white/85 hover:text-white transition">
+              <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              <span>WhatsApp — 0731 951 406</span>
+            </a>
+            <a href="mailto:info@sidverge.com" class="flex items-center gap-3.5 text-white/85 hover:text-white transition">
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>info@sidverge.com</span>
+            </a>
+            <p class="text-white/45 pt-2">Nairobi Hub · Serving Kenya, DR Congo, Belgium, United States &amp; Ukraine</p>
           </div>
 
-          <!-- Form + Confirmation State -->
-          <div class="md:col-span-7 reveal reveal-delay-1">
+          <div class="md:col-span-7 reveal">
             <form id="briefForm" class="space-y-5" novalidate>
-              <!-- Honeypot field for spam bots -->
+              <!-- Honeypot spam trap -->
               <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
 
               <div class="grid sm:grid-cols-2 gap-5">
@@ -1024,6 +804,7 @@
                   <input id="f-org" name="org" required autocomplete="organization" placeholder="Organisation *" class="w-full bg-transparent border-b border-white/25 focus:border-white px-0 py-3 placeholder-white/35 text-white transition">
                 </div>
               </div>
+
               <div class="grid sm:grid-cols-2 gap-5">
                 <div>
                   <label for="f-email" class="sr-only">Email address</label>
@@ -1034,57 +815,51 @@
                   <input id="f-phone" name="phone" autocomplete="tel" placeholder="Phone number" class="w-full bg-transparent border-b border-white/25 focus:border-white px-0 py-3 placeholder-white/35 text-white transition">
                 </div>
               </div>
+
               <div>
                 <label for="f-service" class="sr-only">Service interest</label>
                 <select id="f-service" name="service" required class="w-full bg-[#0A0A0A] border-b border-white/25 focus:border-white px-0 py-3 text-white/85 transition">
                   <option value="">Service interest *</option>
-                  <option value="Pillar 01 — Marketing &amp; Brand Solutions">Pillar 01 — Marketing &amp; Brand Solutions</option>
-                  <option value="Pillar 02 — Research &amp; Technical Consultancy">Pillar 02 — Research &amp; Technical Consultancy</option>
-                  <option value="Both pillars">Both pillars (Integrated assignment)</option>
+                  <option value="Pillar 01 — Marketing, Advertising &amp; Brand Activation">Pillar 01 — Marketing, Advertising &amp; Brand Activation</option>
+                  <option value="Pillar 02 — Research, Consultancy &amp; Data Analytics">Pillar 02 — Research, Consultancy &amp; Data Analytics</option>
+                  <option value="Both pillars (Integrated assignment)">Both pillars (Integrated assignment)</option>
                 </select>
               </div>
+
               <div>
                 <label for="f-message" class="sr-only">Assignment brief</label>
-                <textarea id="f-message" name="message" required rows="4" placeholder="Briefly describe your assignment, timeline, and target counties *" class="w-full bg-transparent border-b border-white/25 focus:border-white px-0 py-3 placeholder-white/35 text-white resize-none transition"></textarea>
+                <textarea id="f-message" name="message" required rows="4" placeholder="Briefly describe your assignment, timeline, and target markets *" class="w-full bg-transparent border-b border-white/25 focus:border-white px-0 py-3 placeholder-white/35 text-white resize-none transition"></textarea>
               </div>
 
-              <p id="formError" class="hidden text-xs text-red-400 font-mono" role="alert"></p>
+              <p id="formError" class="hidden text-sm text-red-400" role="alert"></p>
 
-              <div class="flex flex-wrap items-center gap-4 pt-2">
-                <button type="submit" class="bg-white text-ink px-7 py-3.5 rounded-sm font-semibold hover:bg-silverlight transition">
-                  Submit Brief →
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <button type="submit" class="bg-white text-[#0A0A0A] px-7 py-3.5 rounded-sm font-semibold hover:bg-neutral-200 transition">
+                  Generate Brief &amp; Reference ID →
                 </button>
-                <button type="button" onclick="sendViaWhatsApp()" class="border border-white/30 text-white px-6 py-3.5 rounded-sm text-sm font-medium hover:border-white hover:bg-white/10 transition">
-                  Send via WhatsApp →
+                <button type="button" onclick="sendViaWhatsApp()" class="border border-white/30 text-white px-6 py-3.5 rounded-sm text-sm font-medium hover:bg-white/10 transition">
+                  WhatsApp Directly
                 </button>
+                <a href="tel:+254731951406" class="text-sm text-white/70 hover:text-white transition px-2">
+                  Or call 0731 951 406
+                </a>
               </div>
-              <p class="text-[11px] text-white/40">Submitting generates a unique reference ID and allows instant email or WhatsApp handoff. We reply within one business day.</p>
             </form>
 
-            <!-- Instant Confirmation State -->
-            <div id="briefConfirmation" class="hidden border border-white/20 bg-white/5 p-7 md:p-9 rounded-sm space-y-5" role="status" aria-live="polite">
-              <div class="flex items-center justify-between flex-wrap gap-3">
-                <span class="font-mono text-[10px] tracking-[0.3em] text-silver uppercase">Brief Logged</span>
-                <span id="refIdBadge" class="font-mono text-xs bg-white text-ink px-3 py-1 rounded-sm font-semibold">SV-2026-0000</span>
+            <!-- Confirmation Box -->
+            <div id="confirmationBox" class="hidden bg-[#111111] border border-white/20 rounded-sm p-6 md:p-8 space-y-5">
+              <div class="flex items-center justify-between gap-3 flex-wrap">
+                <span class="font-mono text-xs tracking-[0.2em] text-neutral-300">BRIEF READY</span>
+                <span id="refIdBadge" class="font-mono text-xs bg-white text-[#0A0A0A] px-3 py-1 rounded-sm font-semibold"></span>
               </div>
-              <h3 class="font-display text-2xl md:text-3xl">Thank you. Your brief is ready.</h3>
-              <p class="text-sm text-white/70 leading-relaxed">
-                Reference ID <strong id="refIdText" class="text-white font-mono"></strong> has been generated. Copy your formatted brief or hand it off directly via email or WhatsApp below.
-              </p>
-              <div class="flex flex-wrap items-center gap-3 pt-2">
-                <a id="mailtoHandoff" href="mailto:info@sidverge.com" class="bg-white text-ink px-5 py-3 rounded-sm text-sm font-semibold hover:bg-silverlight transition">
-                  Open in Email →
-                </a>
-                <a id="waHandoff" href="https://wa.me/254729900031" target="_blank" rel="noopener noreferrer" class="border border-white/35 text-white px-5 py-3 rounded-sm text-sm font-medium hover:bg-white/10 transition">
-                  Send on WhatsApp →
-                </a>
-                <button type="button" id="copyBriefBtn" onclick="copyFormattedBrief()" class="border border-white/20 text-white/80 px-4 py-3 rounded-sm text-sm hover:text-white hover:border-white/50 transition">
-                  Copy Brief
-                </button>
+              <p class="text-sm text-white/75">Your brief has been formatted with reference ID <strong id="refIdText" class="text-white"></strong>. Copy it or send immediately via your preferred channel:</p>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" onclick="copyBrief()" id="copyBtn" class="bg-white text-[#0A0A0A] px-5 py-2.5 rounded-sm text-sm font-semibold hover:bg-neutral-200 transition">Copy Brief</button>
+                <a id="waHandoff" href="https://wa.me/254731951406" target="_blank" rel="noopener noreferrer" class="border border-white/30 text-white px-5 py-2.5 rounded-sm text-sm hover:bg-white/10 transition">Send via WhatsApp →</a>
+                <a id="mailtoHandoff" href="mailto:info@sidverge.com" class="border border-white/30 text-white px-5 py-2.5 rounded-sm text-sm hover:bg-white/10 transition">Send via Email</a>
+                <a href="tel:+254731951406" class="border border-white/30 text-white px-5 py-2.5 rounded-sm text-sm hover:bg-white/10 transition">Call 0731 951 406</a>
               </div>
-              <button type="button" onclick="resetBriefForm()" class="text-xs text-white/50 hover:text-white underline underline-offset-4 transition">
-                Submit another enquiry
-              </button>
+              <button type="button" onclick="resetBriefForm()" class="text-xs text-white/50 hover:text-white underline">Edit / submit another brief</button>
             </div>
           </div>
         </div>
@@ -1092,253 +867,125 @@
     </section>
   </main>
 
-  <!-- ================= FOOTER WITH FULL EXACT SVG LOGO LOCKUP ================= -->
-  <footer class="relative bg-[#050505] py-12 md:py-16 border-t border-white/10 overflow-hidden">
-    <div class="max-w-[1440px] mx-auto px-5 md:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
-      <!-- Exact Full Stacked Sidverge SVG Logo -->
-      <div class="flex flex-col items-center md:items-start">
-        <svg viewBox="0 0 220 120" class="h-16 md:h-20 w-auto" fill="none" role="img" aria-label="Sidverge Innovations Limited — Ideas. Strategy. Impact.">
-          <!-- Sculptural S Monogram -->
-          <g transform="translate(76, 4) scale(0.62)">
-            <path d="M84 6 C72 16, 44 21, 31 30 C19 38, 18 52, 28 60 L32 54 C28 46, 33 39, 44 35 C63 29, 80 20, 84 6 Z" fill="#FFFFFF"/>
-            <path d="M38 38 C53 43, 73 48, 84 57 C93 65, 90 79, 75 84 C58 89, 34 89, 22 92 C27 81, 38 75, 54 73 C66 71, 71 67, 68 61 C65 55, 52 52, 35 47 C34 43, 35 40, 38 38 Z" fill="#FFFFFF"/>
-          </g>
-          <!-- Bold Geometric Wordmark -->
-          <text x="110" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Archivo Black, sans-serif" font-size="24" letter-spacing="3.5">SIDVERGE</text>
-          <!-- Flanking Rules & Subtitle -->
-          <line x1="16" y1="95" x2="36" y2="95" stroke="#FFFFFF" stroke-width="1.2" opacity="0.7"/>
-          <text x="110" y="98.5" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="8" font-weight="600" letter-spacing="2.2" opacity="0.9">INNOVATIONS LIMITED</text>
-          <line x1="184" y1="95" x2="204" y2="95" stroke="#FFFFFF" stroke-width="1.2" opacity="0.7"/>
-          <!-- Italic Tagline -->
-          <text x="110" y="113" text-anchor="middle" fill="#C4C4C4" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="11.5" letter-spacing="0.8">Ideas. Strategy. Impact.</text>
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-black py-12 border-t border-white/10">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <svg viewBox="0 0 64 64" class="h-9 w-auto text-white" fill="none" aria-hidden="true">
+          <path d="M44 10 C 31 12, 16 14, 14 23 C 12 31, 20 34, 28 36" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+          <path d="M23 30 C 34 32, 48 34, 49 43 C 50 51, 35 53, 18 55" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
         </svg>
+        <div class="leading-none">
+          <span class="block text-white/90 font-display text-sm tracking-[0.16em]">SIDVERGE</span>
+          <span class="block text-white/45 font-mono text-[8px] tracking-[0.26em] mt-1">INNOVATIONS LIMITED</span>
+        </div>
       </div>
-
+      <p class="text-white/50 text-sm italic font-serif">Ideas. Strategy. Impact.</p>
       <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-white/50">
-        <a href="https://wa.me/254729900031" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">WhatsApp</a>
+        <a href="tel:+254731951406" class="hover:text-white transition">0731 951 406</a>
+        <a href="https://wa.me/254731951406" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">WhatsApp</a>
         <a href="mailto:info@sidverge.com" class="hover:text-white transition">Email</a>
-        <span>© <span id="copyrightYear">2026</span> Sidverge Innovations Limited</span>
+        <span>© <span id="yr">2026</span> Sidverge Innovations Limited</span>
       </div>
     </div>
   </footer>
 
-  <!-- ================= FLOATING WHATSAPP ================= -->
-  <a
-    href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="fixed bottom-5 right-5 md:bottom-7 md:right-7 z-40 w-12 h-12 md:w-14 md:h-14 bg-[#0A0A0A] text-white rounded-full shadow-xl border border-white/20 flex items-center justify-center hover:scale-105 transition softpulse"
-    aria-label="Chat with Sidverge on WhatsApp"
-  >
-    <svg class="w-6 h-6 md:w-7 md:h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-  </a>
+  <!-- ================= FLOATING ACTION DOCK (CALL + WHATSAPP + AI CONCIERGE) ================= -->
+  <div class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5">
+    <a href="tel:+254731951406" class="w-11 h-11 md:w-12 md:h-12 bg-[#161616] text-white rounded-full border border-white/25 shadow-xl flex items-center justify-center hover:bg-white hover:text-[#0A0A0A] transition" aria-label="Call Sidverge on 0731 951 406">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <a href="https://wa.me/254731951406?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment." target="_blank" rel="noopener noreferrer" class="w-11 h-11 md:w-12 md:h-12 bg-[#161616] text-white rounded-full border border-white/25 shadow-xl flex items-center justify-center hover:bg-white hover:text-[#0A0A0A] transition" aria-label="WhatsApp Sidverge">
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+    <button id="aiToggle" type="button" class="h-11 md:h-12 px-4 bg-white text-[#0A0A0A] rounded-full shadow-2xl font-semibold text-xs flex items-center gap-2 hover:bg-neutral-200 transition" aria-expanded="false" aria-controls="aiDrawer">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 5.8a2 2 0 001.3 1.3L21 12l-5.8 1.9a2 2 0 00-1.3 1.3L12 21l-1.9-5.8a2 2 0 00-1.3-1.3L3 12l5.8-1.9a2 2 0 001.3-1.3L12 3z"/></svg>
+      <span>AI Concierge</span>
+    </button>
+  </div>
+
+  <!-- ================= SIDVERGE AI CONCIERGE DRAWER ================= -->
+  <aside id="aiDrawer" class="hidden fixed bottom-20 right-5 z-50 w-[calc(100vw-2.5rem)] max-w-sm bg-[#111111] border border-white/20 rounded-sm shadow-2xl overflow-hidden flex flex-col max-h-[75vh]" aria-label="Sidverge AI Concierge">
+    <div class="px-4 py-3.5 bg-[#0A0A0A] border-b border-white/10 flex items-center justify-between">
+      <div>
+        <p class="font-display text-sm tracking-wide text-white">Sidverge AI Concierge</p>
+        <p class="font-mono text-[9px] tracking-[0.2em] text-neutral-400">INSTANT ADVISORY GUIDE</p>
+      </div>
+      <button id="aiClose" type="button" class="text-white/60 hover:text-white p-1" aria-label="Close AI Concierge">✕</button>
+    </div>
+
+    <div id="aiMessages" class="p-4 space-y-3 overflow-y-auto text-xs leading-relaxed flex-1">
+      <div class="bg-[#1A1A1A] border border-white/10 rounded-sm p-3 text-white/85">
+        Welcome to Sidverge Innovations Limited. Ask me about our two pillars, MEL &amp; research models, global footprint, or how to reach Sidney Otuga directly.
+      </div>
+    </div>
+
+    <div class="px-4 py-2 border-t border-white/10 flex flex-wrap gap-1.5 bg-[#0D0D0D]">
+      <button type="button" onclick="askAI('Our two pillars')" class="text-[10px] border border-white/20 text-white/80 hover:bg-white hover:text-[#0A0A0A] px-2.5 py-1 rounded-sm transition">Our two pillars</button>
+      <button type="button" onclick="askAI('MEL & Research models')" class="text-[10px] border border-white/20 text-white/80 hover:bg-white hover:text-[#0A0A0A] px-2.5 py-1 rounded-sm transition">MEL &amp; Research models</button>
+      <button type="button" onclick="askAI('Global client footprint')" class="text-[10px] border border-white/20 text-white/80 hover:bg-white hover:text-[#0A0A0A] px-2.5 py-1 rounded-sm transition">Global client footprint</button>
+      <button type="button" onclick="askAI('Call or WhatsApp Sidney')" class="text-[10px] border border-white/20 text-white/80 hover:bg-white hover:text-[#0A0A0A] px-2.5 py-1 rounded-sm transition">Call or WhatsApp Sidney</button>
+    </div>
+
+    <form id="aiForm" class="p-3 border-t border-white/10 flex gap-2 bg-[#0A0A0A]">
+      <input id="aiInput" type="text" placeholder="Ask a question..." class="flex-1 bg-[#161616] border border-white/15 rounded-sm px-3 py-2 text-xs text-white placeholder-white/40 focus:border-white">
+      <button type="submit" class="bg-white text-[#0A0A0A] px-3.5 py-2 rounded-sm text-xs font-semibold hover:bg-neutral-200 transition">Send</button>
+    </form>
+  </aside>
 
   <script>
-    // ===== DYNAMIC COPYRIGHT YEAR =====
-    const yearEl = document.getElementById('copyrightYear');
-    if (yearEl) yearEl.textContent = new Date().getFullYear();
+    // Dynamic copyright year
+    document.getElementById('yr').textContent = new Date().getFullYear();
 
-    // ===== MOBILE MENU WITH ESC KEY CLOSE =====
+    // Mobile menu toggle + Esc key close
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
-    const menuIconOpen = document.getElementById('menuIconOpen');
-    const menuIconClose = document.getElementById('menuIconClose');
-
-    function setMenuOpen(isOpen) {
-      mobileMenu.classList.toggle('hidden', !isOpen);
-      menuIconOpen.classList.toggle('hidden', isOpen);
-      menuIconClose.classList.toggle('hidden', !isOpen);
-      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    function closeMenu() {
+      mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
     }
-
-    menuBtn.addEventListener('click', () => setMenuOpen(mobileMenu.classList.contains('hidden')));
-    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenuOpen(false)));
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
-        setMenuOpen(false);
-        menuBtn.focus();
+    menuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!open));
+    });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeMenu();
+        aiDrawer.classList.add('hidden');
+        aiToggle.setAttribute('aria-expanded', 'false');
       }
     });
 
-    // ===== INTERACTIVE SPOTLIGHT ON PILLAR 01 =====
-    document.querySelectorAll('.spotlight-card').forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-        card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+    // Scroll reveal
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
       });
-    });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // ===== SCROLL REVEAL =====
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReducedMotion) {
-      document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-    } else {
-      const revealObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.08 });
-      document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-    }
-
-    // ===== KPI COUNTERS (never stuck at 0) =====
-    if (!prefersReducedMotion) {
-      const counterObserver = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (!entry.isIntersecting) return;
-          const el = entry.target;
-          const target = parseInt(el.dataset.target, 10);
-          const suffix = el.dataset.suffix || '';
-          const duration = 850;
-          const start = performance.now();
-
-          function tick(now) {
-            const progress = Math.min((now - start) / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            el.textContent = Math.round(eased * target) + suffix;
-            if (progress < 1) requestAnimationFrame(tick);
-            else el.textContent = target + suffix;
-          }
-          requestAnimationFrame(tick);
-          counterObserver.unobserve(el);
-        });
-      }, { threshold: 0.4 });
-      document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
-    }
-
-    // ===== PILLAR PRE-SELECT & SMOOTH SCROLL =====
-    function selectPillar(value) {
+    // Pre-select pillar from Pillar cards
+    function selectPillar(label) {
       const select = document.getElementById('f-service');
-      if (select) select.value = value;
-      const contact = document.getElementById('contact');
-      if (contact) contact.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-      setTimeout(() => {
-        const nameInput = document.getElementById('f-name');
-        if (nameInput) nameInput.focus({ preventScroll: true });
-      }, 600);
+      if (select) {
+        select.value = label;
+      }
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
     }
 
-    // ===== MOUSE-REACTIVE PARTICLE CONSTELLATION CANVAS =====
-    (function () {
-      const canvas = document.getElementById('particles');
-      if (!canvas || prefersReducedMotion) return;
-      const ctx = canvas.getContext('2d', { alpha: true });
-      let particles = [];
-      let mouse = { x: -9999, y: -9999 };
-      let rafId = null;
-
-      window.addEventListener('mousemove', e => {
-        const rect = canvas.getBoundingClientRect();
-        mouse.x = e.clientX - rect.left;
-        mouse.y = e.clientY - rect.top;
-      });
-      window.addEventListener('mouseleave', () => {
-        mouse.x = -9999;
-        mouse.y = -9999;
-      });
-
-      function setup() {
-        const w = canvas.clientWidth;
-        const h = canvas.clientHeight;
-        const dpr = window.devicePixelRatio || 1;
-        canvas.width = w * dpr;
-        canvas.height = h * dpr;
-        ctx.setTransform(1, 0, 0, 1, 0, 0);
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.scale(dpr, dpr);
-      }
-
-      function seed() {
-        particles = [];
-        const w = canvas.clientWidth;
-        const h = canvas.clientHeight;
-        const count = w < 640 ? 24 : 68;
-        for (let i = 0; i < count; i++) {
-          particles.push({
-            x: Math.random() * w,
-            y: Math.random() * h,
-            r: Math.random() * 1.4 + 0.5,
-            vx: (Math.random() - 0.5) * 0.3,
-            vy: (Math.random() - 0.5) * 0.3,
-            a: Math.random() * 0.45 + 0.25
-          });
-        }
-      }
-
-      function draw() {
-        const w = canvas.clientWidth;
-        const h = canvas.clientHeight;
-        ctx.clearRect(0, 0, w, h);
-
-        for (let i = 0; i < particles.length; i++) {
-          const p = particles[i];
-          p.x += p.vx;
-          p.y += p.vy;
-          if (p.x < 0 || p.x > w) p.vx *= -1;
-          if (p.y < 0 || p.y > h) p.vy *= -1;
-
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(255,255,255,${p.a})`;
-          ctx.fill();
-
-          // Connect to nearby mouse cursor
-          const mdx = p.x - mouse.x;
-          const mdy = p.y - mouse.y;
-          const md = Math.hypot(mdx, mdy);
-          if (md < 140) {
-            ctx.beginPath();
-            ctx.moveTo(p.x, p.y);
-            ctx.lineTo(mouse.x, mouse.y);
-            ctx.strokeStyle = `rgba(255,255,255,${0.28 * (1 - md / 140)})`;
-            ctx.lineWidth = 0.8;
-            ctx.stroke();
-          }
-
-          for (let j = i + 1; j < particles.length; j++) {
-            const q = particles[j];
-            const d = Math.hypot(p.x - q.x, p.y - q.y);
-            if (d < 130) {
-              ctx.beginPath();
-              ctx.moveTo(p.x, p.y);
-              ctx.lineTo(q.x, q.y);
-              ctx.strokeStyle = `rgba(255,255,255,${0.12 * (1 - d / 130)})`;
-              ctx.lineWidth = 0.6;
-              ctx.stroke();
-            }
-          }
-        }
-        rafId = requestAnimationFrame(draw);
-      }
-
-      function boot() {
-        setup();
-        seed();
-        if (rafId) cancelAnimationFrame(rafId);
-        draw();
-      }
-
-      window.addEventListener('load', boot);
-      let resizeTimer;
-      window.addEventListener('resize', () => {
-        clearTimeout(resizeTimer);
-        resizeTimer = setTimeout(() => { setup(); seed(); }, 200);
-      });
-    })();
-
-    // ===== BRIEF INTAKE FORM LOGIC =====
+    // Brief intake form logic
     const briefForm = document.getElementById('briefForm');
+    const confirmationBox = document.getElementById('confirmationBox');
     const formError = document.getElementById('formError');
-    const confirmationBox = document.getElementById('briefConfirmation');
     let lastFormattedBrief = '';
 
     function getFormData() {
       return {
-        honeypot: briefForm.website.value.trim(),
+        website: briefForm.website.value.trim(),
         name: briefForm.name.value.trim(),
         org: briefForm.org.value.trim(),
         email: briefForm.email.value.trim(),
@@ -1348,86 +995,60 @@
       };
     }
 
-    function validateForm(data) {
-      if (data.honeypot) return 'Spam check failed.';
-      if (!data.name || !data.org || !data.email || !data.service || !data.message) {
-        return 'Please complete all required fields marked with *.';
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
-        return 'Please enter a valid email address.';
-      }
+    function validateForm(d) {
+      if (d.website) return 'Submission blocked.';
+      if (!d.name || !d.org || !d.email || !d.service || !d.message) return 'Please complete all required fields (*).';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return 'Please enter a valid email address.';
       return '';
     }
 
-    function formatBrief(data, refId) {
-      return `Reference: ${refId}
-Sidverge Innovations Limited — Project Brief
-Name: ${data.name}
-Organisation: ${data.org}
-Email: ${data.email}
-Phone: ${data.phone || '—'}
-Service Interest: ${data.service}
-Assignment Brief:
-${data.message}`;
+    function formatBrief(d, refId) {
+      return `Sidverge Innovations Limited — Assignment Brief [${refId}]\nName: ${d.name}\nOrganisation: ${d.org}\nEmail: ${d.email}\nPhone: ${d.phone || '—'}\nPillar / Service: ${d.service}\nBrief: ${d.message}`;
     }
 
-    briefForm.addEventListener('submit', e => {
+    briefForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const data = getFormData();
-      const error = validateForm(data);
-      if (error) {
-        formError.textContent = error;
+      const d = getFormData();
+      const err = validateForm(d);
+      if (err) {
+        formError.textContent = err;
         formError.classList.remove('hidden');
         return;
       }
       formError.classList.add('hidden');
-
-      const year = new Date().getFullYear();
-      const rand = Math.floor(1000 + Math.random() * 9000);
-      const refId = `SV-${year}-${rand}`;
-      lastFormattedBrief = formatBrief(data, refId);
-
+      const refId = `SV-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`;
+      lastFormattedBrief = formatBrief(d, refId);
       document.getElementById('refIdBadge').textContent = refId;
       document.getElementById('refIdText').textContent = refId;
-      document.getElementById('mailtoHandoff').href = `mailto:info@sidverge.com?subject=${encodeURIComponent(`Project Brief [${refId}] — ${data.org}`)}&body=${encodeURIComponent(lastFormattedBrief)}`;
-      document.getElementById('waHandoff').href = `https://wa.me/254729900031?text=${encodeURIComponent(lastFormattedBrief)}`;
-
+      document.getElementById('waHandoff').href = `https://wa.me/254731951406?text=${encodeURIComponent(lastFormattedBrief)}`;
+      document.getElementById('mailtoHandoff').href = `mailto:info@sidverge.com?subject=${encodeURIComponent(`Project Brief [${refId}] — ${d.org}`)}&body=${encodeURIComponent(lastFormattedBrief)}`;
       briefForm.classList.add('hidden');
       confirmationBox.classList.remove('hidden');
     });
 
     function sendViaWhatsApp() {
-      const data = getFormData();
-      const error = validateForm(data);
-      if (error) {
-        formError.textContent = error;
+      const d = getFormData();
+      const err = validateForm(d);
+      if (err) {
+        formError.textContent = err;
         formError.classList.remove('hidden');
         return;
       }
       formError.classList.add('hidden');
-      const year = new Date().getFullYear();
-      const refId = `SV-${year}-${Math.floor(1000 + Math.random() * 9000)}`;
-      window.open(`https://wa.me/254729900031?text=${encodeURIComponent(formatBrief(data, refId))}`, '_blank', 'noopener,noreferrer');
+      const refId = `SV-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`;
+      window.open(`https://wa.me/254731951406?text=${encodeURIComponent(formatBrief(d, refId))}`, '_blank', 'noopener,noreferrer');
     }
 
-    function copyFormattedBrief() {
-      if (!lastFormattedBrief) return;
-      const btn = document.getElementById('copyBriefBtn');
-      const temp = document.createElement('textarea');
-      temp.value = lastFormattedBrief;
-      temp.style.position = 'fixed';
-      temp.style.opacity = '0';
-      document.body.appendChild(temp);
-      temp.select();
-      try {
-        document.execCommand('copy');
-        btn.textContent = 'Copied!';
-        setTimeout(() => { btn.textContent = 'Copy Brief'; }, 2000);
-      } catch (err) {
-        btn.textContent = 'Copy failed';
-      } finally {
-        document.body.removeChild(temp);
-      }
+    function copyBrief() {
+      const ta = document.createElement('textarea');
+      ta.value = lastFormattedBrief;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = 'Copy Brief'; }, 2000);
     }
 
     function resetBriefForm() {
@@ -1435,6 +1056,146 @@ ${data.message}`;
       confirmationBox.classList.add('hidden');
       briefForm.classList.remove('hidden');
     }
+
+    // Mouse-reactive particle constellation (transparent canvas)
+    (function() {
+      const canvas = document.getElementById('particles');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d', { alpha: true });
+      let particles = [];
+      let mouse = { x: -9999, y: -9999 };
+
+      function setup() {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        canvas.width = w * (window.devicePixelRatio || 1);
+        canvas.height = h * (window.devicePixelRatio || 1);
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.scale(window.devicePixelRatio || 1, window.devicePixelRatio || 1);
+        particles = [];
+        const count = w < 640 ? 28 : 65;
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.4 + 0.5,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35
+          });
+        }
+      }
+
+      canvas.parentElement.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      canvas.parentElement.addEventListener('mouseleave', () => { mouse.x = -9999; mouse.y = -9999; });
+
+      function draw() {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          if (p.y < 0 || p.y > h) p.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,255,255,0.45)';
+          ctx.fill();
+
+          const mdx = p.x - mouse.x, mdy = p.y - mouse.y;
+          if (Math.sqrt(mdx * mdx + mdy * mdy) < 150) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = 'rgba(255,255,255,0.2)';
+            ctx.lineWidth = 0.7;
+            ctx.stroke();
+          }
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const q = particles[j];
+            const dx = p.x - q.x, dy = p.y - q.y;
+            const d = Math.sqrt(dx * dx + dy * dy);
+            if (d < 120) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.strokeStyle = `rgba(255,255,255,${0.12 * (1 - d / 120)})`;
+              ctx.lineWidth = 0.6;
+              ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(draw);
+      }
+
+      window.addEventListener('resize', setup);
+      setup();
+      draw();
+    })();
+
+    // Sidverge AI Concierge Widget
+    const aiToggle = document.getElementById('aiToggle');
+    const aiDrawer = document.getElementById('aiDrawer');
+    const aiClose = document.getElementById('aiClose');
+    const aiMessages = document.getElementById('aiMessages');
+    const aiForm = document.getElementById('aiForm');
+    const aiInput = document.getElementById('aiInput');
+
+    aiToggle.addEventListener('click', () => {
+      const hidden = aiDrawer.classList.toggle('hidden');
+      aiToggle.setAttribute('aria-expanded', String(!hidden));
+    });
+    aiClose.addEventListener('click', () => {
+      aiDrawer.classList.add('hidden');
+      aiToggle.setAttribute('aria-expanded', 'false');
+    });
+
+    function appendMsg(html, isUser = false) {
+      const div = document.createElement('div');
+      div.className = isUser
+        ? 'bg-white text-[#0A0A0A] rounded-sm p-2.5 ml-8 font-medium'
+        : 'bg-[#1A1A1A] border border-white/10 rounded-sm p-3 text-white/85 mr-4';
+      div.innerHTML = html;
+      aiMessages.appendChild(div);
+      aiMessages.scrollTop = aiMessages.scrollHeight;
+    }
+
+    function getAIReply(q) {
+      const t = q.toLowerCase();
+      if (t.includes('pillar') || t.includes('service') || t.includes('do')) {
+        return 'Sidverge operates two complementary pillars: <strong>01 Marketing, Advertising &amp; Brand Activation</strong> and <strong>02 Research, Consultancy &amp; Data Analytics</strong>. You can engage either pillar independently or as an integrated assignment.';
+      }
+      if (t.includes('mel') || t.includes('research') || t.includes('data') || t.includes('model')) {
+        return 'Our core methodology centers on three models: <strong>Theory of Change &amp; Results Chain</strong>, the <strong>Applied Research Cycle</strong> (mixed-methods), and our 5-stage <strong>Data Analytics &amp; Decision Pipeline</strong> (Ingest → Clean &amp; QA → Model → Visualise → Decision).';
+      }
+      if (t.includes('global') || t.includes('country') || t.includes('footprint') || t.includes('client') || t.includes('congo') || t.includes('belgium') || t.includes('ukraine') || t.includes('us')) {
+        return 'From our Nairobi hub, Sidverge serves clients across <strong>Kenya, DR Congo, Belgium, the United States, and Ukraine</strong> — spanning individuals, SMEs, corporates, governments, NGOs, and development partners.';
+      }
+      if (t.includes('call') || t.includes('phone') || t.includes('whatsapp') || t.includes('sidney') || t.includes('contact') || t.includes('email')) {
+        return 'You can reach Sidney Otuga’s office directly:<br>• <a href="tel:+254731951406" class="underline text-white">Call 0731 951 406</a><br>• <a href="https://wa.me/254731951406" target="_blank" rel="noopener noreferrer" class="underline text-white">WhatsApp 0731 951 406</a><br>• <a href="mailto:info@sidverge.com" class="underline text-white">info@sidverge.com</a>';
+      }
+      return 'Thanks for asking! For tailored guidance on your brief, please <a href="tel:+254731951406" class="underline text-white">call 0731 951 406</a>, <a href="https://wa.me/254731951406" target="_blank" rel="noopener noreferrer" class="underline text-white">message us on WhatsApp</a>, or email <a href="mailto:info@sidverge.com" class="underline text-white">info@sidverge.com</a>.';
+    }
+
+    function askAI(text) {
+      if (!text.trim()) return;
+      appendMsg(text.replace(/</g, '&lt;'), true);
+      setTimeout(() => appendMsg(getAIReply(text)), 220);
+    }
+
+    aiForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = aiInput.value;
+      aiInput.value = '';
+      askAI(val);
+    });
   </script>
 </body>
 </html>
