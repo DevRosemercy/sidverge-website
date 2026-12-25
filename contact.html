@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact | Sidverge Innovations Limited</title>
 <meta name="description" content="Contact Sidverge Innovations Limited — WhatsApp 0729 900 031 or info@sidverge.com.">
-<link rel="icon" href="https://i.ibb.co/27FX4Xj6/Whats-App-Image-2026-12-24-at-21-50-47.jpg" type="image/jpeg">
+<link rel="icon" href="logo.jpg" type="image/jpeg">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -14,7 +14,7 @@
 
 <header class="fixed top-0 inset-x-0 z-50 bg-ink/85 backdrop-blur-md border-b border-white/10">
   <div class="max-w-[1440px] mx-auto px-8 h-20 flex items-center justify-between">
-    <a href="index.html"><img src="https://i.ibb.co/27FX4Xj6/Whats-App-Image-2026-12-24-at-21-50-47.jpg" alt="Sidverge Innovations Limited" class="h-11 w-auto logo-invert"></a>
+    <a href="index.html"><img src="logo.jpg" alt="Sidverge Innovations Limited" class="h-11 w-auto logo-invert"></a>
     <nav class="hidden md:flex items-center gap-9 text-[12px] tracking-[0.18em] uppercase text-white/65">
       <a href="index.html" class="hover:text-white transition">Home</a>
       <a href="services.html" class="hover:text-white transition">Services</a>
@@ -52,4 +52,54 @@
             WhatsApp — 0729 900 031
           </a>
           <a href="mailto:info@sidverge.com" class="flex items-center gap-4 text-white/80 hover:text-white transition">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@sidverge.com
+          </a>
+          <p class="text-white/50">Nairobi, Kenya — serving all 46 counties</p>
+        </div>
+      </div>
+
+      <form class="md:col-span-7 space-y-5 reveal reveal-delay-1" onsubmit="submitContact(event)">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <input name="name" required autocomplete="name" placeholder="Full name" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+          <input name="org" required autocomplete="organization" placeholder="Organisation" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <input name="email" required type="email" autocomplete="email" placeholder="Email address" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+          <input name="phone" autocomplete="tel" placeholder="Phone number" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white">
+        </div>
+        <select name="service" required class="w-full bg-ink border-b border-white/25 px-0 py-3 text-white/70">
+          <option value="">Service interest</option>
+          <option>Pillar 01 — Marketing & Brand Solutions</option>
+          <option>Pillar 02 — Research & Technical Consultancy</option>
+          <option>Both pillars</option>
+        </select>
+        <textarea name="message" required rows="4" placeholder="Briefly describe your assignment" class="w-full bg-transparent border-b border-white/25 px-0 py-3 placeholder-white/35 text-white resize-none"></textarea>
+        <div class="flex flex-wrap items-center gap-6 pt-4">
+          <button type="submit" class="bg-white text-ink px-8 py-4 font-semibold hover:bg-silverlight transition">Send via WhatsApp →</button>
+          <a href="mailto:info@sidverge.com" class="text-sm text-white/60 hover:text-white transition border-b border-white/30 pb-1">Or email us</a>
+        </div>
+        <p class="text-[11px] text-white/40">Sending opens WhatsApp with your brief pre-filled — you press send. We reply within one business day.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="relative bg-black py-14 border-t border-white/10 overflow-hidden">
+  <div class="watermark watermark-dark right-0 top-1/2 -translate-y-1/2 w-[360px] h-[360px] opacity-[0.03]"></div>
+  <div class="section-content max-w-[1440px] mx-auto px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+    <img src="logo.jpg" alt="Sidverge Innovations Limited" class="h-14 w-auto logo-invert opacity-70">
+    <p class="text-white/40 text-sm italic font-serif">Ideas. Strategy. Impact.</p>
+    <div class="flex items-center gap-6 text-sm text-white/40">
+      <a href="https://wa.me/254729900031" target="_blank" class="hover:text-silver transition">WhatsApp</a>
+      <a href="mailto:info@sidverge.com" class="hover:text-silver transition">Email</a>
+      <span>© 2025 Sidverge</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/254729900031?text=Hello%20Sidverge%2C%20I%27d%20like%20to%20discuss%20an%20assignment."
+   target="_blank"
+   class="fixed bottom-7 right-7 z-40 w-14 h-14 bg-ink text-white rounded-full shadow-xl border border-white/15 flex items-center justify-center hover:scale-105 transition softpulse"
+   aria-label="WhatsApp">
+  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.
